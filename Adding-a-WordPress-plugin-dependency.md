@@ -2,6 +2,32 @@
 
 This will prompt the user to install the plugin, within WordPress admin, using http://tgmpluginactivation.com/
 
+### A. Config approach
+
+Example from [./wpdtrt-gallery.php](https://github.com/dotherightthing/wpdtrt-gallery/blob/9c0dec0edcb3adbc741a2809dab2fd6ddab92ac6/wpdtrt-gallery.php#L184-L194)
+
+```
+    $wpdtrt_gallery_plugin = new WPDTRT_Gallery_Plugin(
+      array(
+        ...
+        'plugin_dependencies' => array(
+          // Dependency: Gallery viewer is initialised as sections are scrolled into view
+          array(
+            'name'          => 'DTRT Content Sections',
+            'slug'          => 'wpdtrt-contentsections',
+            'source'        => 'https://github.com/dotherightthing/wpdtrt-contentsections/releases/download/0.0.1/release.zip',
+            'version'       => '0.0.1',
+            'external_url'  => 'https://github.com/dotherightthing/wpdtrt-contentsections',
+            'required'      => true,
+          ),
+          ...
+        )
+      )
+    );
+```
+
+### B. Class approach
+
 Example from [./src/class-wpdtrt-tourdates-plugin](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/src/class-wpdtrt-tourdates-plugin.php#L52-L62)
 
 ```
@@ -14,6 +40,27 @@ Example from [./src/class-wpdtrt-tourdates-plugin](https://github.com/dotheright
 				'required'  => true
 			)
 		);
+
+    	parent::wp_setup();
+```
+
+Example from [.//src/class-wpdtrt-gallery-plugin.php](https://github.com/dotherightthing/wpdtrt-gallery/blob/9c0dec0edcb3adbc741a2809dab2fd6ddab92ac6/src/class-wpdtrt-gallery-plugin.php#L50-L65)
+
+```
+    protected function wp_setup() {
+
+        parent::set_plugin_dependency(
+            array(
+                'name'      => 'DTRT EXIF',
+                'slug'      => 'wpdtrt-exif',
+                'required'  => true
+            ),
+            array(
+                'name'      => 'Regenerate Thumbnails',
+                'slug'      => 'regenerate-thumbnails',
+                'required'  => false
+            )
+        );
 
     	parent::wp_setup();
 ```
