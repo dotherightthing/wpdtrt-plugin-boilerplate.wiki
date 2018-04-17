@@ -1,4 +1,4 @@
-## Add the plugin as a TGMPA dependency
+## 1. Add the plugin as a TGMPA dependency
 
 This will prompt the user to install the plugin, within WordPress admin.
 
@@ -18,7 +18,7 @@ Example from [./src/class-wpdtrt-tourdates-plugin](https://github.com/dotheright
     	parent::wp_setup();
 ```
 
-## Load the plugin during automated unit tests
+## 2. Make the plugin available locally
 
 Adding the plugin as a Composer dependency makes it available locally for PHPUnit tests.
 
@@ -50,6 +50,8 @@ Example from the `wpdtrt-tourdates` mirror on [packagist.com](https://packagist.
 }
 ```
 
+## 3. Load the plugin during automated unit tests
+
 Example from [./tests/bootstrap.php](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/tests/bootstrap.php#L21-L28)
 
 ```
@@ -63,4 +65,22 @@ function _manually_load_plugin() {
 tests_add_filter( 'muplugins_loaded', '_manually_load_plugin' );
 ```
 
+## 4. Document the dependency
 
+Example from [./tests/test-wpdtrt-tourdates.php](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/tests/test-wpdtrt-tourdates.php#L548-L552)
+
+```
+	/**
+	 * Test tourdiaries post type navigation
+	 * 	Note: ambrosite-nextprevious-post-link-plus is loaded in bootstrap.php
+	 */
+	public function test_post_navigation() {
+```
+
+Example from [./README.md](https://github.com/dotherightthing/wpdtrt-tourdates/blob/master/README.md)
+
+```
+## Dependencies
+
+1. The bicycle navigation is built on top of [Ambrosite Next/Previous Post Link Plus](https://wordpress.org/plugins/ambrosite-nextprevious-post-link-plus/)
+```
