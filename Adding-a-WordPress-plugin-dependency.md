@@ -1,6 +1,6 @@
 ## 1. Add the plugin as a TGMPA dependency
 
-This will prompt the user to install the plugin, within WordPress admin.
+This will prompt the user to install the plugin, within WordPress admin, using http://tgmpluginactivation.com/
 
 Example from [./src/class-wpdtrt-tourdates-plugin](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/src/class-wpdtrt-tourdates-plugin.php#L52-L62)
 
