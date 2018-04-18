@@ -78,7 +78,7 @@ Example from [./composer.json](https://github.com/dotherightthing/wpdtrt-tourdat
     },
 ```
 
-As the plugin is intended to be installed via WordPress rather than Composer, it is likely not listed on Packagist.org. Make Composer aware of the source by adding a custom package in Private Packagist, or to the `repositories` section of `composer.json`.
+As the plugin is intended to be installed via WordPress rather than Composer, it is likely not listed on Packagist.org. If the plugin is listed on the [WordPress Plugin Repository](https://wordpress.org/plugins/) the source code will be stored in SVN, rather than a Git-based VCS such as e.g. Github. Make Composer aware of the source by adding a custom package in Private Packagist, or to the `repositories` section of `composer.json`.
 
 Example from the `wpdtrt-tourdates` mirror on [packagist.com](https://packagist.com/orgs/dotherightthing/packages/139748/)
 
