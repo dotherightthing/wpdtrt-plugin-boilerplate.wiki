@@ -24,6 +24,7 @@ This is a two step process: get all the plugin options, then get the specific ke
 Example from [./src/legacy/attachment-field-gps.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/src/legacy/attachment-field-gps.php)
 
 ```
+// the global needs to be referenced when calling plugin methods from a template
 global $wpdtrt_exif_plugin;
 
 $plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
@@ -33,14 +34,12 @@ $google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
 ## Update the value of an option
 
 ```
-global $wpdtrt_foo_plugin;
-
 // get current options
-$plugin_options = $wpdtrt_foo_plugin->get_plugin_options();
+$plugin_options = $this->get_plugin_options();
 
 // add a new option, or update an existing one
 $plugin_options['option_to_update'] = 'baz';
 
 // save the update
-$wpdtrt_foo_plugin->set_plugin_options( $plugin_options );
+$this->set_plugin_options( $plugin_options );
 ```
