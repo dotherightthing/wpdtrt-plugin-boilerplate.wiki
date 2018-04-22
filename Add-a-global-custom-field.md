@@ -2,6 +2,8 @@
 
 The option array describes an input field which will be used to set a value on the plugin options page in WordPress admin.
 
+If you would rather author this value from a widget or shortcode, please see *Add a shortcode or widget custom field [TODO]*.
+
 Example from [./wpdtrt-exif.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/wpdtrt-exif.php)
 
 ```
@@ -23,6 +25,20 @@ Example from [./src/legacy/attachment-field-gps.php](https://github.com/dotherig
 
 ```
 global $wpdtrt_exif_plugin;
+
+$plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
+$google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
+```
+
+## Update the value of an option
+
+```
+global $wpdtrt_foo_plugin;
+
+// get current options
+$plugin_options = $wpdtrt_foo_plugin->get_plugin_options();
+
+// add
 
 $plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
 $google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
