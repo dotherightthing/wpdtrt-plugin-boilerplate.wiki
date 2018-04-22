@@ -21,3 +21,30 @@ Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/bl
       )
     );
 ```
+
+## Make the option available within a shortcode
+
+The relevant `$instance_options` must be selected by using the `$selected_instance_options` array.
+
+Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/blob/master/wpdtrt-map.php)
+
+```
+  function wpdtrt_map_shortcode_init() {
+
+    global $wpdtrt_map_plugin;
+
+    $wpdtrt_map_shortcode = new DoTheRightThing\WPPlugin\Shortcode(
+      array(
+        ...
+        'selected_instance_options' => array(
+          'unique_id',
+          'enlargement_link_text'
+        )
+      )
+    );
+  }
+```
+
+## Make the option available within a widget
+
+TODO
