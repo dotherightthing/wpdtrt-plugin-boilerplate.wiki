@@ -2,7 +2,9 @@
 
 The option array describes an input field which will be used to set a value on the plugin options page in WordPress admin.
 
-If you would rather author this value from a widget or shortcode, please see *Add a shortcode or widget custom field [TODO]*.
+Input field types are self-documented in [./views/form-element-*.php](https://github.com/dotherightthing/wpdtrt-plugin/tree/master/views].
+
+If you would rather author this value from a widget or shortcode, please see [Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Add-a-shortcode-or-widget-option/).
 
 Example from [./wpdtrt-exif.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/wpdtrt-exif.php)
 
