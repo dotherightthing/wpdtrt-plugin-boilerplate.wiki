@@ -5,14 +5,14 @@ The option array describes an input field which will be used to set a value on t
 Example from [./wpdtrt-exif.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/wpdtrt-exif.php)
 
 ```
-    $plugin_options = array(
-      'google_static_maps_api_key' => array(
-        'type' => 'text',
-        'label' => __('Google Static Maps API Key', 'wpdtrt-exif'),
-        'size' => 50,
-        'tip' => __('https://developers.google.com/maps/documentation/static-maps/ > GET A KEY', 'wpdtrt-exif')
-      )
-    );
+$plugin_options = array(
+  'google_static_maps_api_key' => array(
+    'type' => 'text',
+    'label' => __('Google Static Maps API Key', 'wpdtrt-exif'),
+    'size' => 50,
+    'tip' => __('https://developers.google.com/maps/documentation/static-maps/ > GET A KEY', 'wpdtrt-exif')
+  )
+);
 ```
 
 ## Get the value of an option
@@ -22,8 +22,8 @@ This is a two step process: get all the plugin options, then get the specific ke
 Example from [./src/legacy/attachment-field-gps.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/src/legacy/attachment-field-gps.php)
 
 ```
-	global $wpdtrt_exif_plugin;
+global $wpdtrt_exif_plugin;
 
-	$plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
-	$google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
+$plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
+$google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
 ```
