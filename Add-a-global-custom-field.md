@@ -38,8 +38,9 @@ global $wpdtrt_foo_plugin;
 // get current options
 $plugin_options = $wpdtrt_foo_plugin->get_plugin_options();
 
-// add
+// add a new option, or update an existing one
+$plugin_options['option_to_update'] = 'baz';
 
-$plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
-$google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
+// save the update
+$wpdtrt_foo_plugin->set_plugin_options( $plugin_options );
 ```
