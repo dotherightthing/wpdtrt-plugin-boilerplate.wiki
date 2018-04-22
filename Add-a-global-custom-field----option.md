@@ -1,4 +1,4 @@
-## 1. Register a new plugin option
+## Register an option
 
 The option array describes an input field which will be used to set a value on the plugin options page in WordPress admin.
 
@@ -13,4 +13,17 @@ Example from [./wpdtrt-exif.php](https://github.com/dotherightthing/wpdtrt-exif/
         'tip' => __('https://developers.google.com/maps/documentation/static-maps/ > GET A KEY', 'wpdtrt-exif')
       )
     );
+```
+
+## Get the value of an option
+
+This is a two step process: get all the plugin options, then get the specific key.
+
+Example from [./src/legacy/attachment-field-gps.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/src/legacy/attachment-field-gps.php)
+
+```
+	global $wpdtrt_exif_plugin;
+
+	$plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
+	$google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
 ```
