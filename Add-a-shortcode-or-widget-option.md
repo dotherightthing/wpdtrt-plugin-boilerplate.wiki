@@ -1,8 +1,8 @@
 ## Register an option
 
-The option array describes an input field which will be used to set a value on the plugin options page in WordPress admin.
+The option array describes an input field which will be used to set a value within a widget in WordPress admin, or when authoring a shortcode in the WordPress editor / in a PHP file.
 
-Input field types are self-documented in [./views/form-element-*.php](https://github.com/dotherightthing/wpdtrt-plugin/tree/master/views].
+Input field types are self-documented in [./views/form-element-*.php](https://github.com/dotherightthing/wpdtrt-plugin/tree/master/views).
 
 Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/blob/master/wpdtrt-map.php)
 
