@@ -1,4 +1,4 @@
-Various options are stored in a single, multidimensional $options array, which is stored in the WordPress Options table.
+Various options are stored in a single, multidimensional `$options` array, which is stored in the WordPress Options table.
 
 ## `$options['plugin_options']`
 
