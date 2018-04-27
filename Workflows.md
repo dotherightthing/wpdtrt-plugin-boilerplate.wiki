@@ -1,6 +1,6 @@
 ## Development
 
-## Set up a new plugin
+### Set up a new plugin
 
 1. [Install and run the WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation).
 
