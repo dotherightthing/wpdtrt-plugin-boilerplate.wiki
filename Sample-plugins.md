@@ -1,4 +1,4 @@
-The following plugins were generated using the [WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate) to use `wpdtrt-plugin`:
+The following plugins use [DTRT WP Plugin](https://github.com/dotherightthing/wpdtrt-plugin), and were generated using the [WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate).
 
 1. [DTRT Anchor Links](https://github.com/dotherightthing/wpdtrt-anchorlinks)
 1. [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks)
