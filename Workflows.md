@@ -1,3 +1,13 @@
+## System requirements
+
+1. [WordPress](https://wordpress.org/)
+2. [Node.js & NPM](https://nodejs.org/en/)
+3. [Composer](https://getcomposer.org/)
+4. [Yarn](https://yarnpkg.com/en/)
+5. [Gulp](https://gulpjs.com/)
+
+---
+
 ## Development
 
 ### Set up a new plugin
@@ -36,6 +46,8 @@ $ bash bin/install-wp-tests.sh YOUR_TESTING_DB_NAME YOUR_TESTING_DB_USERNAME YOU
 // Run ./tests
 $ phpunit
 ```
+
+---
 
 ## Distribution
 
