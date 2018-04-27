@@ -13,7 +13,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 * What: WordPress plugin dependencies required by the Plugin
 * Format: An array of [TGMPA dependencies](http://tgmpluginactivation.com/configuration/), each describing a source repository
 * Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php) (config object)
-* Updates: Set in class-wpdtrt-pluginname-plugin (set_plugin_dependency in wp_setup)
+* Updates: Set in [class-wpdtrt-pluginname-plugin](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/src/class-wpdtrt-test-plugin.php) (`set_plugin_dependency()` in `wp_setup()`)
 * See: [Add a WordPress plugin dependency](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Add-a-WordPress-plugin-dependency)
 
 ## `$options['instance_options']`
