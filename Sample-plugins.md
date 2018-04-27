@@ -1,0 +1,10 @@
+The following plugins were generated using the [WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate) to use `wpdtrt-plugin`:
+
+1. [DTRT Anchor Links](https://github.com/dotherightthing/wpdtrt-anchorlinks)
+1. [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks)
+1. [DTRT Content Sections](https://github.com/dotherightthing/wpdtrt-contentsections)
+1. [DTRT EXIF](https://github.com/dotherightthing/wpdtrt-exif)
+1. [DTRT Gallery](https://github.com/dotherightthing/wpdtrt-gallery)
+1. [DTRT Map](https://github.com/dotherightthing/wpdtrt-map)
+1. [DTRT Tour Dates](https://github.com/dotherightthing/wpdtrt-tourdates)
+1. [DTRT Weather](https://github.com/dotherightthing/wpdtrt-weather)
