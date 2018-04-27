@@ -1,0 +1,53 @@
+## Development
+
+### Run development build task
+
+1. Install (any new) PHP dependencies (Composer)
+2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
+3. Lint PHP and JavaScript code
+4. Generate PHP documentation
+5. Convert SCSS into CSS
+6. Watch for changes to files
+
+```
+// from a generated 'child' plugin:
+$ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+
+// from this plugin
+$ gulp dev
+```
+
+### Run unit tests
+
+WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
+
+```
+// Make mysqladmin available to install-wp-tests.sh
+// https://github.com/dotherightthing/wpdtrt-plugin/issues/68
+$ source ~/.bash_profile
+
+// Install WordPress Test Suite
+$ bash bin/install-wp-tests.sh YOUR_TESTING_DB_NAME YOUR_TESTING_DB_USERNAME YOUR_TESTING_DB_PASSWORD 127.0.0.1 latest
+
+// Run ./tests
+$ phpunit
+```
+
+## Distribution
+
+### Run distribution build task
+
+1. Install (any new) PHP dependencies (Composer)
+2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
+3. Lint PHP and JavaScript code
+4. Generate PHP documentation
+5. Convert SCSS into CSS
+6. Generate `./release.zip`
+
+```
+// from a generated 'child' plugin:
+$ gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+
+// from this plugin
+$ gulp dist
+```
