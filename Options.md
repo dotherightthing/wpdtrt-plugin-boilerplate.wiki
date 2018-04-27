@@ -6,7 +6,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Format: An array of options, each describing a form input for data display and collection
 * Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php)
 * Updates: Updated via user input on plugin options page
-* See: [Add a global option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Add-a-global-option)
+* See: [Options: Add a global option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-global-option)
 
 ## `$options['plugin_dependencies']`
 
@@ -14,7 +14,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Format: An array of [TGMPA dependencies](http://tgmpluginactivation.com/configuration/), each describing a source repository
 * Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php) (config object)
 * Updates: Set in [class-wpdtrt-pluginname-plugin](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/src/class-wpdtrt-test-plugin.php) (`set_plugin_dependency()` in `wp_setup()`)
-* See: [Options: Add a WordPress plugin dependency](Options:-Add-a-WordPress-plugin-dependency)
+* See: [Options: Add a WordPress plugin dependency](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-WordPress-plugin-dependency)
 
 ## `$options['instance_options']`
 
@@ -22,7 +22,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Format: An array of options, each describing a form input for data display and collection
 * Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php)
 * Updates: Updated via user input on widget screen, and coded shortcode options
-* See: [Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Add-a-shortcode-or-widget-option)
+* See: [Options: Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-shortcode-or-widget-option)
 
 ## `$options['plugin_data']`
 
