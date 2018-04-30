@@ -32,15 +32,19 @@ Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpp
 
 #### `name` _required_
 
+(e.g. `wpdtrt_map_shortcode`)
+
 The real shortcode name, registered within `new DoTheRightThing\WPPlugin\Shortcode(...)`
 
 #### `shortcode_parameter` _optional_
 
-e.g. `unique_id`, `enlargement_link_text`, etc
+(e.g. `unique_id`, `enlargement_link_text`, etc)
 
 One or more custom shortcode options, added to the `selected_instance_options` array within `new DoTheRightThing\WPPlugin\Shortcode(...)`
 
 #### `number` _required_
+
+(e.g. `1`)
 
 Legacy option used internally, this will be removed at some point
 
