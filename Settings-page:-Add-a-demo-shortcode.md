@@ -52,7 +52,7 @@ Legacy option used internally, this will be removed at some point
 
 (e.g. `mock_acf_map`)
 
-Mock data to replace data that is only available on posts/pages. 
+Mock data to replace data that is only available on posts/pages 
 
 ## Using mock data
 
