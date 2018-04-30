@@ -30,12 +30,27 @@ Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpp
 
 ### Options
 
-1. `name` [required] - the real shortcode name, registered within `new DoTheRightThing\WPPlugin\Shortcode(...)`
-2. `shortcode_parameter` (e.g. `unique_id`, `enlargement_link_text`) etc [optional] - one or more custom shortcode options, added to the `selected_instance_options` array within `new DoTheRightThing\WPPlugin\Shortcode(...)`
-3. `number` [required] - used internally for API demos, this may be removed at some point
-4. `mock_*` (e.g. `mock_acf_map`) [optional] - mock data to replace data that is only available on posts/pages. 
+#### `name` _required_
 
-### Using mock data
+The real shortcode name, registered within `new DoTheRightThing\WPPlugin\Shortcode(...)`
+
+#### `shortcode_parameter` _optional_
+
+e.g. `unique_id`, `enlargement_link_text`, etc
+
+One or more custom shortcode options, added to the `selected_instance_options` array within `new DoTheRightThing\WPPlugin\Shortcode(...)`
+
+#### `number` _required_
+
+Legacy option used internally, this will be removed at some point
+
+#### `mock_*` _optional_
+
+(e.g. `mock_acf_map`)
+
+Mock data to replace data that is only available on posts/pages. 
+
+## Using mock data
 
 Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpplugin/src/class-wpdtrt-map-plugin.php):
 
