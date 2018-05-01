@@ -1,4 +1,17 @@
-## System requirements
+## Summary
+
+DTRT WP Plugin uses Gulp and Travis build systems and provides several different workflows.
+
+### Status
+
+* Stable @ 1.3.2
+* Needs further documentation, see Issues
+
+***
+
+## Usage
+
+### System requirements
 
 1. [WordPress](https://wordpress.org/)
 2. [Node.js & NPM](https://nodejs.org/en/)
@@ -6,15 +19,13 @@
 4. [Yarn](https://yarnpkg.com/en/)
 5. [Gulp](https://gulpjs.com/)
 
----
+### Development
 
-## Development
-
-### Set up a new plugin
+#### Set up a new plugin
 
 1. [Install and run the WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation).
 
-### Run development build task
+#### Run development build task
 
 1. Install (any new) PHP dependencies (Composer)
 2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
@@ -31,7 +42,7 @@ $ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd .
 $ gulp dev
 ```
 
-### Run unit tests
+#### Run unit tests
 
 WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
 
@@ -49,11 +60,9 @@ $ phpunit
 
 *If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
 
----
+### Distribution
 
-## Distribution
-
-### Run distribution build task
+#### Run distribution build task
 
 1. Install (any new) PHP dependencies (Composer)
 2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
