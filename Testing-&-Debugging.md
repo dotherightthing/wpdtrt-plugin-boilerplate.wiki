@@ -1,18 +1,18 @@
 ## Testing
 
-### Demo shortcode
+### A) Demo shortcode
 
 The demo shortcode can also be useful in checking that shortcode arguments generate the correct output.
 
-## Manual testing
+### B) Manual testing
 
 Testing the plugin in a dedicated WordPress install prevents other plugins from creating conflicts.
 
-## Unit tests
+### C) Unit tests
 
 Unit tests may be authored in `./tests/test-pluginname.php`. See the top of the generated file for some helpful resources.
 
-### Automated testing (local)
+#### Automated testing (local)
 
 Tests can be run as follows. Test results are output to the Terminal.
 
@@ -25,7 +25,7 @@ yarn install
 gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 
-### Automated testing (CI server)
+#### Automated testing (CI server)
 
 When code is pushed to the GitHub repository, any unit tests are automatically run by the Travis CI (Continious Integration) server.
 
@@ -33,7 +33,7 @@ If any of these tests fail, the `build | passing` badge on the GitHub project pa
 
 ## Debugging
 
-### Debug helper
+### A) Debug helper
 
 PHP can be debugged using the bundled [DTRT Debug](https://github.com/dotherightthing/wpdtrt-debug).
 
@@ -68,4 +68,3 @@ $debug->log( $STRING_OR_ARRAY );
 #### Viewing debug messages
 
 Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
-
