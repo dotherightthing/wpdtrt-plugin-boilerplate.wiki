@@ -5,7 +5,8 @@ DTRT WP Plugin uses Gulp and Travis build systems and provides several different
 ### Status
 
 * Stable @ 1.3.2
-* Needs further documentation, see Issues
+* Needs further documentation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
+* Builds are long running and require optimisation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
 
 ***
 
