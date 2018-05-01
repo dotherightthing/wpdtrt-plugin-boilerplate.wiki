@@ -2,7 +2,7 @@
 
 ### A) Demo shortcode
 
-The demo shortcode can also be useful in checking that shortcode arguments generate the correct output.
+The [demo shortcode](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Settings-page:-Add-a-demo-shortcode) can also be useful in checking that different shortcode arguments and combinations generate the correct output.
 
 ### B) Manual testing
 
@@ -68,3 +68,7 @@ $debug->log( $STRING_OR_ARRAY );
 #### Viewing debug messages
 
 Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
+
+## Linting
+
+TODO (PHPDoc, Gulp, CS etc)
