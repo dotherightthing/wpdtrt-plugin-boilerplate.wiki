@@ -1,6 +1,21 @@
+## Summary
+
+DTRT Plugin uses a configuration array, separated into several different option types.
+
+### Status
+
+* Stable @ 1.3.2
+* Needs further documentation
+
+***
+
+## Option types
+
 Various options are stored in a single, multidimensional `$options` array, which is saved to the WordPress Options table.
 
-## `$options['plugin_options']`
+### Plugin options
+
+`$options['plugin_options']`
 
 * What: Global options available anywhere in the Plugin
 * Format: An array of options, each describing a form input for data display and collection
@@ -8,7 +23,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Updates: Updated via user input on plugin options page
 * See: [Options: Add a global option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-global-option)
 
-## `$options['plugin_dependencies']`
+### Plugin dependencies
+
+`$options['plugin_dependencies']`
 
 * What: WordPress plugin dependencies required by the Plugin
 * Format: An array of [TGMPA dependencies](http://tgmpluginactivation.com/configuration/), each describing a source repository
@@ -16,7 +33,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Updates: Set in [class-wpdtrt-pluginname-plugin](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/src/class-wpdtrt-test-plugin.php) (`set_plugin_dependency()` in `wp_setup()`)
 * See: [Options: Add a WordPress plugin dependency](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-WordPress-plugin-dependency)
 
-## `$options['instance_options']`
+### Instance Options
+
+`$options['instance_options']`
 
 * What: Widget & Shortcode options
 * Format: An array of options, each describing a form input for data display and collection
@@ -24,7 +43,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Updates: Updated via user input on widget screen, and coded shortcode options
 * See: [Options: Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-shortcode-or-widget-option)
 
-## `$options['plugin_data']`
+### Plugin data
+
+`$options['plugin_data']`
 
 * What: API response
 * Format: JSON
@@ -32,7 +53,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 * Updates: Updated via repeat calls to the API after a timeout (via options page)
 * See: -
 
-## `$options['plugin_data_options']`
+### Plugin data options
+
+`$options['plugin_data_options']`
 
 * What: meta data attached to the plugin data, to determine refresh frequency
 * Format: An array containing two options: `last_updated` and `force_refresh`
