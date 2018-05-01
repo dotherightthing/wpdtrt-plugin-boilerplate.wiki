@@ -29,7 +29,7 @@ gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd
 
 When code is pushed to the GitHub repository, any unit tests are automatically run by the Travis CI (Continious Integration) server.
 
-If any of these tests fail, the `build | passing` badge on the GitHub project page will change to read `build | failing`. Click the badge to view the Travis build log to better understand which test has failed.
+If any of these tests fail, the `build|passing` badge on the GitHub project page will change to read `build|failing`. Click the badge to view the Travis build log to better understand which test has failed.
 
 ## Debugging
 
