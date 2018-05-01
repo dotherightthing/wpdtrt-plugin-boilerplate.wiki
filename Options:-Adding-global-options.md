@@ -1,6 +1,6 @@
 ## Summary
 
-The DTRT Plugin configuration supports user-configurable global options.
+DTRT Plugin supports user-configurable global options.
 
 ### Status
 
