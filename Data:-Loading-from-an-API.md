@@ -1,6 +1,6 @@
 ## Status
 
-**Unstable [1.3.2](https://github.com/dotherightthing/wpdtrt-plugin/releases/tag/1.3.2), needs further testing & documentation**
+**Unstable @[1.3.2](https://github.com/dotherightthing/wpdtrt-plugin/releases/tag/1.3.2), needs further testing & documentation**
 
 ## Summary
 
