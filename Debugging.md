@@ -20,19 +20,16 @@ if ( WP_DEBUG ) {
 
 ```
 <?php
-
 ...
-
 global $debug;
 $debug->log( $STRING_OR_ARRAY );
-
 ...
 
 ?>
 ```
 
+[Other debugging functions are available](https://github.com/dotherightthing/wpdtrt-debug#filephp).
+
 ## Viewing debug messages
 
-Debug messages are output to `your_wordpress_folder/wp-content/debug.log`.
-
-
+Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
