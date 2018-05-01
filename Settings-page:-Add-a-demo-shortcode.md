@@ -1,7 +1,19 @@
 ## Summary
+
+DTRT WP Plugin supports display of a demo shortcode on the plugin settings page.
+
+### Status
+
+* Stable @ 1.3.2
+* Needs further work, see Issues
+
+***
+
+## Usage
+
 One demo shortcode may be displayed on the plugin settings page. This gives plugin users a preview of a real shortcode and displays the shortcode string required to achieve it. 
 
-## Authoring a demo shortcode
+### Authoring a demo shortcode
 
 `demo_shortcode_params` are set in the root plugin page, `wpdtrt-pluginname.php`.
 
@@ -28,33 +40,33 @@ Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpp
   }
 ```
 
-### Options
+#### Options
 
-#### `name` _required_
+##### `name` _required_
 
 (e.g. `wpdtrt_map_shortcode`)
 
 The real shortcode name, registered within `new DoTheRightThing\WPPlugin\Shortcode(...)`
 
-#### `shortcode_parameter` _optional_
+##### `shortcode_parameter` _optional_
 
 (e.g. `unique_id`, `enlargement_link_text`, etc)
 
 One or more custom shortcode options, added to the `selected_instance_options` array within `new DoTheRightThing\WPPlugin\Shortcode(...)`
 
-#### `number` _required_
+##### `number` _required_
 
 (e.g. `1`)
 
 Legacy option used internally, this will be removed at some point
 
-#### `mock_*` _optional_
+##### `mock_*` _optional_
 
 (e.g. `mock_acf_map`)
 
 Mock data to replace data that is only available on posts/pages 
 
-## Using mock data
+### Using mock data
 
 Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpplugin/src/class-wpdtrt-map-plugin.php):
 
@@ -84,4 +96,3 @@ Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpp
         return $acf_map;
     }
 ```
-
