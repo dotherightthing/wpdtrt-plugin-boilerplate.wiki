@@ -6,7 +6,7 @@ The [demo shortcode](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Setti
 
 ### B) Manual testing
 
-Testing the plugin in a dedicated WordPress install prevents other plugins from creating conflicts.
+Testing the plugin in a dedicated WordPress install prevents other plugins from contributing their own bugs.
 
 ### C) Unit tests
 
