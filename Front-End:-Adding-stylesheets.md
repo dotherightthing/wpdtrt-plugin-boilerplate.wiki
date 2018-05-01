@@ -1,4 +1,17 @@
-## Default stylesheets
+## Summary
+
+DTRT Plugin handles loading of plugin Stylesheet files.
+
+### Status
+
+* Stable @ 1.3.2
+* Needs further documentation re loading of additional stylesheets
+
+***
+
+## Usage
+
+### Default stylesheets
 
 * `frontend.css` stylesheet is automatically added to public facing pages
 * `backend.css` stylesheet is automatically added to admin pages
