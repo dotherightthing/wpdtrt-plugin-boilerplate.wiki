@@ -1,3 +1,7 @@
+## Status
+
+**Unstable [1.3.2](https://github.com/dotherightthing/wpdtrt-plugin/releases/tag/1.3.2), needs further testing & documentation**
+
 ## Summary
 
 DTRT Plugin contains placeholder code for loading API data.
@@ -36,7 +40,3 @@ Example from [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks):
 ## Triggering a call to the API
 
 API data is loaded via Ajax when the plugin settings are saved (assuming that an API key has been supplied in the provided form field).
-
-## Status
-
-**Unstable, needs further testing & documentation**
