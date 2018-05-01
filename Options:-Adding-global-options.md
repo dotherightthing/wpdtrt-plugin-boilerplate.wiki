@@ -1,4 +1,16 @@
-## Register an option
+## Summary
+
+The DTRT Plugin configuration supports user-configurable global options.
+
+### Status
+
+* Stable @ 1.3.2
+
+***
+
+## Usage
+
+### Register an option
 
 The option array describes an input field which will be used to set a value on the plugin options page in WordPress admin.
 
@@ -19,7 +31,7 @@ $plugin_options = array(
 );
 ```
 
-## Get the value of an option
+### Get the value of an option
 
 This is a two step process: get all the plugin options, then get the specific key.
 
@@ -33,7 +45,7 @@ $plugin_options = $wpdtrt_exif_plugin->get_plugin_options();
 $google_static_maps_api_key = $plugin_options['google_static_maps_api_key'];
 ```
 
-## Update the value of an option
+### Update the value of an option
 
 ```
 // get current options
