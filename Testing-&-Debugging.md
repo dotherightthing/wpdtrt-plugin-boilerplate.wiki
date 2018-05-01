@@ -1,0 +1,71 @@
+## Testing
+
+### Demo shortcode
+
+The demo shortcode can also be useful in checking that shortcode arguments generate the correct output.
+
+## Manual testing
+
+Testing the plugin in a dedicated WordPress install prevents other plugins from creating conflicts.
+
+## Unit tests
+
+Unit tests may be authored in `./tests/test-pluginname.php`. See the top of the generated file for some helpful resources.
+
+### Automated testing (local)
+
+Tests can be run as follows. Test results are output to the Terminal.
+
+```
+// setup (if not run already)
+composer install
+yarn install 
+
+// run unit tests
+gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+```
+
+### Automated testing (CI server)
+
+When code is pushed to the GitHub repository, any unit tests are automatically run by the Travis CI (Continious Integration) server.
+
+If any of these tests fail, the `build | passing` badge on the GitHub project page will change to read `build | failing`. Click the badge to view the Travis build log to better understand which test has failed.
+
+## Debugging
+
+### Debug helper
+
+PHP can be debugged using the bundled [DTRT Debug](https://github.com/dotherightthing/wpdtrt-debug).
+
+#### Setup
+
+Add this code to `your_wordpress_folder/wp-config.php`:
+
+```
+define('WP_DEBUG', true);
+
+if ( WP_DEBUG ) {
+  define('WP_DEBUG_LOG', true);
+  define('WP_DEBUG_DISPLAY', false);
+  @ini_set('display_errors', 0);
+}
+```
+
+#### Usage
+
+```
+<?php
+...
+global $debug;
+$debug->log( $STRING_OR_ARRAY );
+...
+
+?>
+```
+
+[Other debugging functions are available](https://github.com/dotherightthing/wpdtrt-debug#filephp).
+
+#### Viewing debug messages
+
+Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
+
