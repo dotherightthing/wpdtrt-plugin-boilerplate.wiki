@@ -1,18 +1,30 @@
-## Testing
+## Summary
 
-### A) Demo shortcode
+DTRT WP Plugin supports common & best practice approaches to debugging and testing.
+
+### Status
+
+* Stable @ 1.3.2
+
+***
+
+## Usage
+
+### Testing
+
+#### A) Demo shortcode
 
 The [demo shortcode](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Settings-page:-Add-a-demo-shortcode) can also be useful in checking that different shortcode arguments and combinations generate the correct output.
 
-### B) Manual testing
+#### B) Manual testing
 
 Testing the plugin in a dedicated WordPress install prevents other plugins from contributing their own bugs.
 
-### C) Unit tests
+#### C) Unit tests
 
 Unit tests may be authored in `./tests/test-pluginname.php`. See the top of the generated file for some helpful resources.
 
-#### Automated testing (local)
+##### Automated testing (local)
 
 Tests can be run as follows. Test results are output to the Terminal.
 
@@ -25,19 +37,19 @@ yarn install
 gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 
-#### Automated testing (CI server)
+##### Automated testing (CI server)
 
 When code is pushed to the GitHub repository, any unit tests are automatically run by the Travis CI (Continious Integration) server.
 
 If any of these tests fail, the `build|passing` badge on the GitHub project page will change to read `build|failing`. Click the badge to view the Travis build log to better understand which test has failed.
 
-## Debugging
+### Debugging
 
-### A) Debug helper
+#### A) Debug helper
 
 PHP can be debugged using the bundled [DTRT Debug](https://github.com/dotherightthing/wpdtrt-debug).
 
-#### Setup
+##### Setup
 
 Add this code to `your_wordpress_folder/wp-config.php`:
 
@@ -51,7 +63,7 @@ if ( WP_DEBUG ) {
 }
 ```
 
-#### Usage
+##### Usage
 
 ```
 <?php
@@ -65,10 +77,10 @@ $debug->log( $STRING_OR_ARRAY );
 
 [Other debugging functions are available](https://github.com/dotherightthing/wpdtrt-debug#filephp).
 
-#### Viewing debug messages
+##### Viewing debug messages
 
 Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
 
-## Linting
+### Linting
 
 TODO (PHPDoc, Gulp, CS etc)
