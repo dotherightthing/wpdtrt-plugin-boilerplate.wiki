@@ -1,8 +1,21 @@
-## 1. Add the plugin as a TGMPA dependency
+## Summary
+
+DTRT Plugin supports user-configurable plugin dependencies.
+
+### Status
+
+* Stable @ 1.3.2
+* Needs further documentation and testing re adding 3rd party styles and scripts.
+
+***
+
+## Usage
+
+### 1. Add the plugin as a TGMPA dependency
 
 This will prompt the user to install the plugin, within WordPress admin, using http://tgmpluginactivation.com/
 
-### A. Config approach
+#### A. Config approach
 
 Example from [./wpdtrt-gallery.php](https://github.com/dotherightthing/wpdtrt-gallery/blob/9c0dec0edcb3adbc741a2809dab2fd6ddab92ac6/wpdtrt-gallery.php#L184-L194)
 
@@ -26,7 +39,7 @@ Example from [./wpdtrt-gallery.php](https://github.com/dotherightthing/wpdtrt-ga
     );
 ```
 
-### B. Class approach
+#### B. Class approach
 
 Example from [./src/class-wpdtrt-tourdates-plugin](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/src/class-wpdtrt-tourdates-plugin.php#L52-L62)
 
@@ -65,7 +78,7 @@ Example from [.//src/class-wpdtrt-gallery-plugin.php](https://github.com/dotheri
     	parent::wp_setup();
 ```
 
-## 2. Make the plugin available locally
+### 2. Make the plugin available locally
 
 Adding the plugin as a Composer dependency makes it available in a semi or fully automated testing environment.
 
@@ -97,7 +110,7 @@ Example from the `wpdtrt-tourdates` mirror on [packagist.com](https://packagist.
 }
 ```
 
-## 3. Load the plugin during automated unit tests
+### 3. Load the plugin during automated unit tests
 
 Example from [./tests/bootstrap.php](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/tests/bootstrap.php#L21-L28)
 
@@ -112,7 +125,7 @@ function _manually_load_plugin() {
 tests_add_filter( 'muplugins_loaded', '_manually_load_plugin' );
 ```
 
-## 4. Document the dependency
+### 4. Document the dependency
 
 Example from [./tests/test-wpdtrt-tourdates.php](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/tests/test-wpdtrt-tourdates.php#L548-L552)
 
