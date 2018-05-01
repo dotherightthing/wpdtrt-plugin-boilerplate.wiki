@@ -19,16 +19,16 @@ This is an evolution of several other approaches:
 
 #### [Yeoman Plugin Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate)
 
-+ generates a WordPress plugin from a Yeoman template
-- difficult to track evolving changes to boilerplate code
+* generates a WordPress plugin from a Yeoman template
+* difficult to track evolving changes to boilerplate code
 
 #### [Base theme](https://github.com/dotherightthing/wpdtrt)
 
-+ WordPress parent theme
-+ bundles common functionality
-- functionality too tightly coupled
+* WordPress parent theme
+* bundles common functionality
+* functionality too tightly coupled
 
 #### 3rd party class
 
-- someone else's code
-- not intuitive
+* someone else's code
+* not intuitive
