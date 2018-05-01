@@ -5,6 +5,7 @@ DTRT Plugin uses a configuration array, separated into several different option 
 ### Status
 
 * Stable @ 1.3.2
+* Option merging may be problematic with old data is used, use `unset()` to remove unwanted persistent array keys
 * Needs further documentation
 
 ***
