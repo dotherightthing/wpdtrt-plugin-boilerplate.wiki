@@ -1,10 +1,15 @@
-## Status
-
-**Unstable @[1.3.2](https://github.com/dotherightthing/wpdtrt-plugin/releases/tag/1.3.2), needs further testing & documentation**
-
 ## Summary
 
-DTRT Plugin contains placeholder code for loading API data.
+DTRT Plugin supports Ajax API requests.
+
+### Status
+
+* Unstable @ 1.3.2
+* Needs further testing & documentation
+
+***
+
+## Usage
 
 To implement an API request to your own plugin, add a `get_api_data` method.
 
