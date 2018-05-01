@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports Ajax API requests.
+DTRT WP Plugin supports Ajax API requests.
 
 ### Status
 
