@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin was created to power many plugins.
+DTRT WP Plugin was created to power many plugins.
 
 ### Status
 
