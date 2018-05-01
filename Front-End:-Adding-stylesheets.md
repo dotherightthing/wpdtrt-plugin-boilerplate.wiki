@@ -8,5 +8,10 @@ These stylesheets are editable via `./scss/frontend.scss` and `./scss/backend.sc
 To regenerate `./css/frontend.css` and `./css/backend.css`
 
 ```
+// setup (if not run already)
+composer install
+yarn install 
+
+// compile SCSS to CSS
 gulp css --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
