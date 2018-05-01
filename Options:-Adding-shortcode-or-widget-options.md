@@ -1,4 +1,17 @@
-## Register an option
+## Summary
+
+DTRT Plugin supports user-configurable shortcodes and widgets.
+
+### Status
+
+* Stable @ 1.3.2
+* Needs further documentation and testing re passing values to template, and overriding templates
+
+***
+
+## Usage
+
+### Register an option
 
 The option array describes an input field which will be used to set a value within a widget in WordPress admin, or when authoring a shortcode in the WordPress editor / in a PHP file.
 
@@ -22,7 +35,7 @@ Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/bl
     );
 ```
 
-## Make the option available within a shortcode
+### Make the option available within a shortcode
 
 The relevant `$instance_options` must be selected by using the `$selected_instance_options` array.
 
@@ -45,6 +58,6 @@ Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/bl
   }
 ```
 
-## Make the option available within a widget
+### Make the option available within a widget
 
 TODO
