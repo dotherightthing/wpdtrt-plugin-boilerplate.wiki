@@ -11,6 +11,8 @@ DTRT WP Plugin supports Ajax API requests.
 
 ## Usage
 
+### Request data from API
+
 To implement an API request to your own plugin, add a `get_api_data` method.
 
 Example from [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks):
@@ -42,6 +44,12 @@ Example from [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks):
     }
 ```
 
-## Triggering a call to the API
+### Triggering a call to the API
 
 API data is loaded via Ajax when the plugin settings are saved (assuming that an API key has been supplied in the provided form field).
+
+### Get saved data
+
+```
+$data = $this->get_plugin_data();
+```
