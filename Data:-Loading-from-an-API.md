@@ -17,14 +17,20 @@ To implement an API request to your own plugin, use the `(plugin_name)_set_api_e
 
 Example from [DTRT Forms](https://github.com/dotherightthing/wpdtrt-forms):
 
+Create the filter function:
+
 ```
-    protected function wp_setup() {
-    	parent::wp_setup();
-
-	// add actions and filters here
-        add_filter( 'wpdtrt_forms_set_api_endpoint', [$this, 'filter_set_api_endpoint'] );
-    }
-
+    /**
+     * Set the API endpoint
+     *  The filter is applied in wpplugin->get_api_endpoint()
+     *
+     * @return      string $endpoint
+     *
+     * @since       1.3.4
+     *
+     * @example
+     *  add_filter( 'wpdtrt_forms_set_api_endpoint', [$this, 'filter_set_api_endpoint'] );
+     */
     public function filter_set_api_endpoint() {
         $plugin_options = $this->get_plugin_options();
         $endpoint = '';
@@ -35,6 +41,17 @@ Example from [DTRT Forms](https://github.com/dotherightthing/wpdtrt-forms):
         }
 
         return $endpoint;
+    }
+```
+
+Add the filter in `wp_setup()`:
+
+```
+    protected function wp_setup() {
+    	parent::wp_setup();
+
+	// add actions and filters here
+        add_filter( 'wpdtrt_forms_set_api_endpoint', [$this, 'filter_set_api_endpoint'] );
     }
 ```
 
