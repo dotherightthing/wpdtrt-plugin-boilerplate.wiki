@@ -64,3 +64,27 @@ API data is loaded via Ajax when the plugin settings are saved via the Settings 
 ```
 $data = $this->get_plugin_data();
 ```
+
+Data is stored in an associative array.
+
+Example response from API:
+
+```
+{
+    "albumId": 1,
+    "id": 1,
+    "title": "accusamus beatae ad facilis cum similique qui sunt",
+    "url": "http://placehold.it/600/92c952",
+    "thumbnailUrl": "http://placehold.it/150/92c952"
+}
+```
+
+Associative array stored via `$this->set_plugin_data()`:
+
+Array (
+    'albumId' => 1
+    'id' => 1
+    'title' => 'accusamus beatae ad facilis cum similique qui sunt'
+    'url' => 'http://placehold.it/600/92c952'
+    'thumbnailUrl' => 'http://placehold.it/150/92c952'
+)
