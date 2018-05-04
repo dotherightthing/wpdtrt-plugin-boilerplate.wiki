@@ -16,6 +16,7 @@ The following plugins use [DTRT WP Plugin](https://github.com/dotherightthing/wp
 1. [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks)
 1. [DTRT Content Sections](https://github.com/dotherightthing/wpdtrt-contentsections)
 1. [DTRT EXIF](https://github.com/dotherightthing/wpdtrt-exif)
+1. [DTRT Forms](https://github.com/dotherightthing/wpdtrt-forms)
 1. [DTRT Gallery](https://github.com/dotherightthing/wpdtrt-gallery)
 1. [DTRT Map](https://github.com/dotherightthing/wpdtrt-map)
 1. [DTRT Tour Dates](https://github.com/dotherightthing/wpdtrt-tourdates)
