@@ -65,9 +65,9 @@ API data is loaded via Ajax when the plugin settings are saved via the Settings 
 $data = $this->get_plugin_data();
 ```
 
-Data is stored in an associative array.
+#### Data is stored in an associative array
 
-Example response from API:
+Example response `$data` from API:
 
 ```
 {
@@ -79,7 +79,7 @@ Example response from API:
 }
 ```
 
-Associative array stored via `$this->set_plugin_data()`:
+`$data` as an associative array:
 
 ```
 Array (
