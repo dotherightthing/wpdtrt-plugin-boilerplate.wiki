@@ -22,7 +22,7 @@ Create the filter function:
 ```
     /**
      * Set the API endpoint
-     *  The filter is applied in wpplugin->get_api_endpoint()
+     *  The filter is applied in wpplugin->get_api_data()
      *
      * @return      string $endpoint
      *
