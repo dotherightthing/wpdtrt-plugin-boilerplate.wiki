@@ -81,6 +81,7 @@ Example response from API:
 
 Associative array stored via `$this->set_plugin_data()`:
 
+```
 Array (
     'albumId' => 1
     'id' => 1
@@ -88,3 +89,4 @@ Array (
     'url' => 'http://placehold.it/600/92c952'
     'thumbnailUrl' => 'http://placehold.it/150/92c952'
 )
+```
