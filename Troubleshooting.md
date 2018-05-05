@@ -33,3 +33,7 @@ Reinstall the TGMPA dependency by running the following workflow:
 ```
 gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
+
+## Constant `WPDTRT_PLUGIN_VERSION` already defined
+
+Please see [Issue 96](https://github.com/dotherightthing/wpdtrt-plugin/issues/96)
