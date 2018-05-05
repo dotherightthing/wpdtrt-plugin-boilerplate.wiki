@@ -5,7 +5,7 @@ Common issues and solutions.
 ### Status
 
 * Added @ 1.3.6
-* Fix `[reference needed]`
+* Needs further documentation re `[reference needed]`
 
 ***
 
