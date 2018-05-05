@@ -1,3 +1,14 @@
+## Summary
+
+Common issues and solutions.
+
+### Status
+
+* Added @ 1.3.6
+* Fix `[reference needed]`
+
+***
+
 ## Plugin won't activate
 
 > PHP Fatal error:  require_once(): Failed opening required '/path/to/pluginname/vendor/tgmpa/tgm-plugin-activation/class-tgm-plugin-activation.php' (include_path='.:/Applications/MAMP/bin/php/php5.6.30/lib/php') in /path/to/pluginname/vendor/dotherightthing/wpdtrt-plugin/src/Plugin.php on line 161
