@@ -4,7 +4,7 @@ DTRT WP Plugin was created to power many plugins.
 
 ### Status
 
-* Up to date @ 1.3.2
+* Up to date @ 1.3.6
 
 ***
 
