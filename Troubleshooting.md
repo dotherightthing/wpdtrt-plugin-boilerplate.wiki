@@ -5,7 +5,7 @@ Common issues and solutions.
 ### Status
 
 * Added @ 1.3.6
-* Needs further documentation re `[reference needed]`
+* Needs further documentation: `[reference needed]`
 
 ***
 
@@ -20,5 +20,5 @@ This error indicates that the TGMPA plugin loader dependency is missing. Certain
 Run the following workflow:
 
 ```
-gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
