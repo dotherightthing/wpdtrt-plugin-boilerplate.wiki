@@ -67,15 +67,14 @@ __Requires: DTRT WP Plugin 1.4.5+__
 
 The root `package.json` is the canonical source for the current `version` of DTRT WP Plugin and its child plugins.
 
+1. update `version` field in the root copy of `package.json`
+2. perform text replacements to reflect the new version
+
 ```
-// 1. update 'version' in the root copy of package.json
-
-// 2. perform text replacements to reflect the new version
-
-// 2a. from DTRT WP Plugin
+// from DTRT WP Plugin
 $ gulp bump
 
-// 2b. or, from a generated 'child' plugin, which as DTRT WP Plugin as a dependency
+// or, from a generated 'child' plugin, which as DTRT WP Plugin as a dependency
 $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 
