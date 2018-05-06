@@ -4,8 +4,9 @@ DTRT WP Plugin supports user-configurable plugin dependencies.
 
 ### Status
 
-* Stable @ 1.3.2
+* Stable @ 1.4.6
 * Needs further documentation and testing re adding 3rd party styles and scripts.
+* PHPUnit has a conflict when loading plugins with autoloaders (as MU plugins)
 
 ***
 
