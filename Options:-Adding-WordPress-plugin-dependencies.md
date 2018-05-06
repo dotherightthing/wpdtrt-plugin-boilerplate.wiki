@@ -80,13 +80,12 @@ Example from [.//src/class-wpdtrt-gallery-plugin.php](https://github.com/dotheri
 
 ### 2. Make the plugin available locally
 
-Adding the plugin as a Composer dependency makes it available in a semi or fully automated testing environment.
+Adding the plugin as a Composer dev dependency makes it available in a semi or fully automated testing environment.
 
 Example from [./composer.json](https://github.com/dotherightthing/wpdtrt-tourdates/blob/eccf36b93f2342a04dca6a227ea0f303033bc728/composer.json#L19-L22)
 
 ```
-    "require": {
-        "dotherightthing/wpdtrt-plugin": "^1.0.0",
+    "require-dev": {
         "ambrosite/nextprevious-post-link-plus": "2.4.*"
     },
 ```
