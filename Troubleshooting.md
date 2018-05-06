@@ -9,6 +9,10 @@ Common issues and solutions.
 
 ***
 
+## Old version of DTRT WP Plugin is loaded
+
+Check that [Private Packagist](https://packagist.com/) has the most recent copy.
+
 ## Plugin won't activate
 
 ### Error message
