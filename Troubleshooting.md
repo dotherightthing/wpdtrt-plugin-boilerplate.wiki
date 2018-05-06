@@ -9,7 +9,35 @@ Common issues and solutions.
 
 ***
 
+## Tests can't be run
+
+### Error message
+
+Running the tests:
+
+```
+gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+```
+
+Generates this error message:
+
+> Fatal error: Uncaught exception 'Exception' with message 'Could not find /var/folders/0y/31dr5mx52c98lmldc_zpw3w00000gn/T/wordpress-tests-lib/includes/functions.php, have you run bin/install-wp-tests.sh ?' in /Volumes/DanBackup/Websites/wpdtrt-gallery/tests/bootstrap.php:15
+
+### Explanation
+
+This error indicates that the test framework has not been installed, and the test database not created.
+
+### Common causes
+
+* You have manually edited `composer.json` prior to a commit, then run `composer update`
+
+### Solution
+
+Follow the steps to [Run unit tests](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Workflows#run-unit-tests).
+
 ## Old version of DTRT WP Plugin is loaded
+
+### Solution
 
 Check that [Private Packagist](https://packagist.com/) has the most recent copy.
 
@@ -30,7 +58,7 @@ This error indicates that the TGMPA plugin loader dependency is missing.
 * Certain workflows [reference needed] remove TGMPA to prevent conflicts with documentation generators
 * You have manually edited `composer.json` prior to a commit, then run `composer update`
 
-### Fix
+### Solution
 
 Reinstall the TGMPA dependency by running the following workflow:
 
