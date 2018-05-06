@@ -61,7 +61,9 @@ $ phpunit
 
 *If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
 
-### Bump version (requires DTRT WP Plugin 1.4.5)
+### Bump version
+
+__Requires: DTRT WP Plugin 1.4.5+__
 
 The root `package.json` is the canonical source for the current `version` of DTRT WP Plugin and its child plugins.
 
