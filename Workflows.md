@@ -68,7 +68,7 @@ __Requires: DTRT WP Plugin 1.4.5+__
 The root `package.json` is the canonical source for the current `version` of DTRT WP Plugin and its child plugins.
 
 1. manually update `version` field in the root copy of `package.json`
-2. automatically perform text replacements to reflect the new version
+2. automatically perform text replacements to reflect the new version:
 
 ```
 // 2a. from DTRT WP Plugin
