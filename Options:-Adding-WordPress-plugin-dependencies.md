@@ -112,16 +112,22 @@ Example from the `wpdtrt-tourdates` mirror on [packagist.com](https://packagist.
 
 ### 3. Load the plugin during automated unit tests
 
-Example from [./tests/bootstrap.php](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/tests/bootstrap.php#L21-L28)
+The additional `CONSTANT` tells `pluginroot.php` where to find the Composer's `autoload.php`.
 
 ```
 /**
  * Manually load the plugin being tested, and any dependencies.
  */
 function _manually_load_plugin() {
-	require dirname( dirname( __FILE__ ) ) . '/wpdtrt-tourdates.php';
-	require dirname( dirname( __FILE__ ) ) . '/vendor/ambrosite/nextprevious-post-link-plus/ambrosite-post-link-plus.php';
+  require dirname( dirname( __FILE__ ) ) . '/wpdtrt-tourdates.php';
+
+  if ( !defined( 'PLUGINNAME_TEST_DEPENDENCY' ) ) {
+    define( 'PLUGINNAME_TEST_DEPENDENCY', true );
+  }
+
+  require dirname( dirname( __FILE__ ) ) . '/vendor/vendorname/pluginname/pluginroot.php';
 }
+
 tests_add_filter( 'muplugins_loaded', '_manually_load_plugin' );
 ```
 
