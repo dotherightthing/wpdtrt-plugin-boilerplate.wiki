@@ -112,7 +112,7 @@ Example from the `wpdtrt-tourdates` mirror on [packagist.com](https://packagist.
 
 ### 3. Load the plugin during automated unit tests
 
-The additional `CONSTANT` tells `pluginroot.php` where to find the Composer's `autoload.php`.
+The additional `CONSTANT` tells `pluginroot.php` where to find Composer's `autoload.php`.
 
 ```
 /**
