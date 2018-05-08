@@ -74,7 +74,7 @@ The root `package.json` is the canonical source for the current `version` of DTR
 // 2a. from DTRT WP Plugin
 $ gulp bump
 
-// 2b. or, from a generated 'child' plugin, which as DTRT WP Plugin as a dependency
+// 2b. or, from a generated 'child' plugin, which has DTRT WP Plugin as a dependency
 $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 
