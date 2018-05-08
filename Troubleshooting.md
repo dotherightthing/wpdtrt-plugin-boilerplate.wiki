@@ -30,6 +30,8 @@ This error indicates that the test framework has not been installed, and the tes
 ### Common causes
 
 * You have manually edited `composer.json` prior to a commit, then run `composer update`
+* You have restarted your machine or recovered from a partial crash
+* You have opened a new Terminal window (`bash_profile` issue)
 
 ### Solution
 
