@@ -12,9 +12,13 @@ If you have debugging enabled, a message similar to this will be output to `debu
 
 ## Explanation
 
+### Background
+
 [TGMPA](https://github.com/TGMPA/TGM-Plugin-Activation/) is a 3rd party module for requiring and loading (PHP-based) plugins into WordPress. TGMPA allows developers to tell theme/plugin users that they could/should/must have a particular plugin, and notifies them when an update is available. It mirrors the functionality of the built-in WordPress plugin management system, but also crucially allows developers to require plugins which haven't been published to the [WordPress Plugin Directory](https://wordpress.org/plugins/) (including the DTRT plugins), although the update notifications don't work in that case.
 
 DTRT WP Plugin uses TGMPA to specify plugin dependencies when building WordPress themes, and when building plugins that piggyback on existing plugin functionality. DTRT WP Plugin also loads these plugins via Composer, so that unit tests can be run with them present, but they are not bundled with the plugin as it breaks their upgrade path via WordPress.
+
+### Cause
 
 TGMPA has a known issue with its autoloading. The code within the autoloaded files appears to assume that it will be run within a WordPress environment. This doesn't happen until the PHPUnit step of the build, so TGMPA fails, taking out PHPDoc in the process. See [TGMPA: Fatal error when using composer](https://github.com/TGMPA/TGM-Plugin-Activation/issues/236) and [DTRT WP Plugin: PHPDoc fails due to TGMPA](https://github.com/dotherightthing/wpdtrt-plugin/issues/12)
 
