@@ -20,4 +20,10 @@ TGMPA has a known issue with its autoloading. The code within the autoloaded fil
 
 DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until after PHPDoc has run. In order to prevent TGMPA from being loaded too soon, a reference to the TGMPA package is stored within a (valid) custom key in composer.json's `extra` field - `require-after-phpdoc`. 
 
-https://github.com/dotherightthing/wpdtrt-plugin/blob/0136da826f7350726cd11d4403d426eae6aadfa7/composer.json#L48-L52
+```
+    "extra": [
+        {
+            "require-after-phpdoc": "tgmpa/tgm-plugin-activation:2.6.*"
+        }
+    ]
+```
