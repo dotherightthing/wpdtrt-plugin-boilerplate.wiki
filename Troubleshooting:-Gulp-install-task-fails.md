@@ -1,16 +1,16 @@
-## `gulp install` fails
+## Trigger
 
 ```
 gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./  
 ```
 
-### Error message
+## Error message
 
 If you have debugging enabled, a message similar to this will be output to `debug.log`:
 
 > Call to undefined function did_action() in /Volumes/DanBackup/Websites/wpdtrt-blocks/vendor/tgmpa/tgm-plugin-activation/class-tgm-plugin-activation.php
 
-### Explanation
+## Explanation
 
 [TGMPA](https://github.com/TGMPA/TGM-Plugin-Activation/) is a 3rd party module for requiring and loading (PHP-based) plugins into WordPress. TGMPA allows developers to tell theme/plugin users that they could/should/must have a particular plugin, and notifies them when an update is available. It mirrors the functionality of the built-in WordPress plugin management system, but also crucially allows developers to require plugins which haven't been published to the [WordPress Plugin Directory](https://wordpress.org/plugins/) (including the DTRT plugins), although the update notifications don't work in that case.
 
