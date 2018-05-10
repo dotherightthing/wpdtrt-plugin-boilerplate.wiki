@@ -37,6 +37,8 @@ DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until afte
 ]
 ```
 
+Gulp orchestrates the plugin build and runs the composer install early on, uninstalls TGMPA prior to PHPDoc being run (useful for local dev updates), then reinstalls it before PHPUnit is run.
+
 ## Common causes
 
 * You have manually edited `composer.json` prior to a commit, then run `composer update`
