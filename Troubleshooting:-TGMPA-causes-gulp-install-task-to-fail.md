@@ -25,7 +25,9 @@ DTRT WP Plugin uses TGMPA to specify plugin dependencies when building WordPress
 
 ### Cause
 
-TGMPA has a known issue with its autoloading. The code within the autoloaded files appears to assume that it will be run within a WordPress environment. This doesn't happen until the PHPUnit step of the build, so TGMPA fails, taking out PHPDoc in the process. See [TGMPA: Fatal error when using composer](https://github.com/TGMPA/TGM-Plugin-Activation/issues/236) and [DTRT WP Plugin: PHPDoc fails due to TGMPA](https://github.com/dotherightthing/wpdtrt-plugin/issues/12)
+TGMPA has a known issue with its autoloading. The code within the autoloaded files appears to assume that it will be run within a WordPress environment. This doesn't happen until the PHPUnit step of the build, so TGMPA fails, taking out PHPDoc in the process. See [TGMPA: Fatal error when using composer](https://github.com/TGMPA/TGM-Plugin-Activation/issues/236) and [DTRT WP Plugin: PHPDoc fails due to TGMPA](https://github.com/dotherightthing/wpdtrt-plugin/issues/12).
+
+### Workaround
 
 DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until after PHPDoc has run. In order to prevent TGMPA from being loaded too soon, a reference to the TGMPA package is stored within a (valid) custom key in composer.json's `extra` field - `require-after-phpdoc`. 
 
