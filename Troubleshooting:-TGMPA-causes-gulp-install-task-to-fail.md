@@ -29,7 +29,7 @@ TGMPA has a known issue with its autoloading. The code within the autoloaded fil
 
 ### Workaround
 
-DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until after PHPDoc has run. In order to prevent TGMPA from being loaded too soon, a reference to the TGMPA package is stored within a (valid) custom key in composer.json's `extra` field - `require-after-phpdoc`. 
+DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until after PHPDoc has run. In order to prevent TGMPA from being loaded too soon, a reference to the TGMPA package is stored within a (valid) custom `require-after-phpdoc` key in composer.json's `extra` field. 
 
 ```
 "extra": [
