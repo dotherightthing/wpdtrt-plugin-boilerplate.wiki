@@ -27,3 +27,16 @@ DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until afte
         }
     ]
 ```
+
+## Common causes
+
+* You have manually edited `composer.json` prior to a commit, then run `composer update`
+* You have a stale composer lock file
+* The vendor file contains out-of-date packages
+
+## Solution
+
+1. Delete the `vendor` folder: `rm -rf vendor`
+2. Download dependencies and update the lock file: `composer update`
+3. Install build dependencies: `yarn install`
+4. Install plugin dependencies: `gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./`
