@@ -35,8 +35,8 @@ DTRT WP Plugin sidesteps this issue by deferring the loading of TGMPA until afte
 ## Common causes
 
 * You have manually edited `composer.json` prior to a commit, then run `composer update`
-* You have a stale composer lock file
-* The vendor file contains out-of-date packages
+* You have a stale `composer.lock` file
+* The `vendor` file contains out-of-date packages
 
 ## Solution
 
