@@ -1,7 +1,7 @@
 ## Status
 
 * Added @ 1.4.14
-* Resolves local install issue with DTRT Gallery
+* Resolves local install issue with [DTRT Gallery](https://github.com/dotherightthing/wpdtrt-gallery/)
 
 ## Trigger
 
