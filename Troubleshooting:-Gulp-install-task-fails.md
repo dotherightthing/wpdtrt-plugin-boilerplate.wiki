@@ -1,3 +1,8 @@
+## Status
+
+* Added @ 1.4.14
+* Resolves local install issue with DTRT Gallery
+
 ## Trigger
 
 ```
