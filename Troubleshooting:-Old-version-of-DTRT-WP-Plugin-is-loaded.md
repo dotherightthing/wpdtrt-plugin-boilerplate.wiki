@@ -45,7 +45,7 @@ In a normal WordPress environment, each plugin would be loaded separately (DTRT 
 
 From Composer's perspective, there is only one `vendor` folder for the plugin package and only one version of DTRT WP Plugin can be installed in here.
 
-Normally this works fine, because each dependency bundles its own copy of DTRT WP Plugin, and so can use whichever version it requires.
+Normally this works fine, because each plugin is its own package, with its own dependencies and `vendor` folder. It bundles its own copy of DTRT WP Plugin, and so can use whichever version it requires.
 
 But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) dictates which version of DTRT WP Plugin is used [because it is loaded first - TODO CHECK].
 
