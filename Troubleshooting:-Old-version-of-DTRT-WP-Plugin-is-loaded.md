@@ -47,7 +47,9 @@ From Composer's perspective, there is only one `vendor` folder for the plugin pa
 
 Normally this works fine, because each plugin is its own package, with its own dependencies and `vendor` folder. It bundles its own copy of DTRT WP Plugin, and so can use whichever version it requires.
 
-But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. It dictates which version of DTRT WP Plugin is used [because it is loaded first - TODO CHECK]. Its dependents are dependents in the same package, rather than separate packages [TODO CHECK].
+But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. It dictates which version of DTRT WP Plugin is used [because it is loaded first - TODO CHECK]. Its dependents are dependents in the same package, rather than separate packages with their own vendor folders. They are loaded via bootstrap.php which loads php files from the composer vendor folder not the fully packaged zips downloaded by TGMPA [TODO FINISH].
+
+> DoTheRightThing\WPPlugin\r_1_4_14\Plugin' not found in /home/travis/build/dotherightthing/wpdtrt-gallery/vendor/dotherightthing/wpdtrt-contentsections/src/class-wpdtrt-contentsections-plugin.php
 
 This means that when the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is run, it cannot load the version of DTRT WP Plugin that is associated with it. The only version available is the one required by its *dependee*. If these versions are not the same, then an error will be thrown and PHPUnit will not be able to continue.
 
