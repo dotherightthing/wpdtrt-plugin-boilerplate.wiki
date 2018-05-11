@@ -32,7 +32,7 @@ For example:
 * `wpdtrt-gallery` depends on `wpdtrt-contentsections`
 * `wpdtrt-weather` depends on `wpdtrt-exif`
 
-If `wpdtrt-contentsections` is not updated __before__ `wpdtrt-gallery`, an update of `wpdtrt-gallery` will lock in the outdated dependency information associated with `wpdtrt-contentsections`.
+If `wpdtrt-contentsections` is not updated __before__ `wpdtrt-anchorlinks`, an update of `wpdtrt-anchorlinks` will lock in the outdated dependency information associated with `wpdtrt-contentsections`.
 
 ## Solution
 
