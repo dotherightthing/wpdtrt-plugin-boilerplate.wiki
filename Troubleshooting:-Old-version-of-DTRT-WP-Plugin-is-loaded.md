@@ -47,7 +47,7 @@ From Composer's perspective, there is only one `vendor` folder for the plugin pa
 
 Normally this works fine, because each plugin is its own package, with its own dependencies and `vendor` folder. It bundles its own copy of DTRT WP Plugin, and so can use whichever version it requires.
 
-But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. Its dependents are dependents in the same package - not separate packages with their own `vendor` folders. They are loaded via `bootstrap.php`, which loads their WordPress root `.php` file directly from the Composer `vendor` folder. 
+But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. Its dependents are dependents in the same package - not separate packages with their own `vendor` folders. They are *siblings* of DTRT WP Plugin and are loaded via `bootstrap.php`, which loads their WordPress root `.php` file directly from the Composer `vendor` folder. 
 
 Because Composer can only install one version of each package, it installs the newer version required by the *dependee* [TODO CHECK], (newer if this was updated first, via `gulp bump`). The *dependee* also dictates which version of DTRT WP Plugin is used, because it is loaded first [TODO CHECK].
 
