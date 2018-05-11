@@ -63,4 +63,4 @@ When bulk updating plugins, update `wpdtrt-contentsections` and `wpdtrt-exif` fi
 
 ## Alternative Solution
 
-Check that [Private Packagist](https://packagist.com/) has the most recent copy.
+It's also worth checking that [Private Packagist](https://packagist.com/) has the most recent copy. This information is pushed from Github to Private Packagist on push via a webhook.
