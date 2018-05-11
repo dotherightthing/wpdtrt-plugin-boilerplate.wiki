@@ -39,8 +39,6 @@ For each plugin, `tests/bootstrap.php` is responsible for loading the plugin int
 
 ### Cause
 
-[TODO - check]
-
 When the unit tests run, the plugin and its dependencies are loaded.
 
 In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). Each dependency would bundle its own copy of DTRT WP Plugin, and so could use whichever version it required.
