@@ -2,7 +2,7 @@
 
 * Added @ 1.3.6
 * Updated @ 1.4.15
-* Revisit [TO CHECK]
+* Revisit [TODO CHECK]
 
 ## Trigger
 
@@ -45,9 +45,9 @@ When the unit tests run, the plugin and its dependencies are loaded.
 
 In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). Each dependency would bundle its own copy of DTRT WP Plugin, and so could use whichever version it required.
 
-In the WordPress test environment, each plugin is also loaded separately (via `test/bootstrap.php`), but the automated composer install only installs the DTRT WP Plugin dependency of the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) [TO CHECK].
+In the WordPress test environment, each plugin is also loaded separately (via `test/bootstrap.php`), but the automated composer install only installs the DTRT WP Plugin dependency of the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) [TODO CHECK].
 
-When plugins are loaded, the first one to use a version of `wpdtrt-plugin` will be the one that decides what is autoloaded [TO CHECK]. 
+When plugins are loaded, the first one to use a version of `wpdtrt-plugin` will be the one that decides what is autoloaded [TODO CHECK]. 
 
 Therefore if `wpdtrt-contentsections` is not updated __before__ `wpdtrt-anchorlinks`, an update of `wpdtrt-anchorlinks` will lock in the outdated dependency information associated with `wpdtrt-contentsections`.
 
