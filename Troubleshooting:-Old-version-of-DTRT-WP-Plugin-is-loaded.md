@@ -47,7 +47,9 @@ From Composer's perspective, there is only one `vendor` folder for the plugin pa
 
 Normally this works fine, because each plugin is its own package, with its own dependencies and `vendor` folder. It bundles its own copy of DTRT WP Plugin, and so can use whichever version it requires.
 
-But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. It dictates which version of DTRT WP Plugin is used [because it is loaded first - TODO CHECK]. Its dependents are dependents in the same package, rather than separate packages with their own `vendor` folders. They are loaded via `bootstrap.php` which loads their WordPress root `.php` file directly from the composer vendor folder, not the fully packaged zips downloaded by TGMPA [TODO FINISH]. Because Composer can only install one version of each package, it installs the newer version required by the parent (which was updated/bumped first) [TODO CHECK].
+But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. It dictates which version of DTRT WP Plugin is used [because it is loaded first - TODO CHECK]. Its dependents are dependents in the same package, rather than separate packages with their own `vendor` folders. They are loaded via `bootstrap.php` which loads their WordPress root `.php` file directly from the Composer `vendor` folder, not the fully packaged zips downloaded by TGMPA [TODO FINISH]. Because Composer can only install one version of each package, it installs the newer version required by the parent (which was updated/bumped first) [TODO CHECK].
+
+This means that the older version required by the dependent is not installed nor available:
 
 > DoTheRightThing\WPPlugin\r_1_4_14\Plugin' not found in /home/travis/build/dotherightthing/wpdtrt-gallery/vendor/dotherightthing/wpdtrt-contentsections/src/class-wpdtrt-contentsections-plugin.php
 
