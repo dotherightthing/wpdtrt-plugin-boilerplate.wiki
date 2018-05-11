@@ -2,6 +2,7 @@
 
 * Added @ 1.3.6
 * Updated @ 1.4.15
+* Revisit [TO CHECK]
 
 ## Trigger
 
@@ -22,7 +23,9 @@ If you have debugging enabled, a message similar to this will be output to `debu
 > Fatal error: Class 'DoTheRightThing\WPPlugin\r_1_4_14\Plugin' not found in /home/travis/build/dotherightthing/wpdtrt-gallery/vendor/dotherightthing/wpdtrt-contentsections/src/class-wpdtrt-contentsections-plugin.php on line 19
 > [01:28:10] 'phpunit' errored after 887 ms
 
-## Cause
+## Explanation
+
+### Background
 
 Some generated plugins have other generated plugins as dependencies.
 
@@ -32,7 +35,21 @@ For example:
 * `wpdtrt-gallery` depends on `wpdtrt-contentsections`
 * `wpdtrt-weather` depends on `wpdtrt-exif`
 
-If `wpdtrt-contentsections` is not updated __before__ `wpdtrt-anchorlinks`, an update of `wpdtrt-anchorlinks` will lock in the outdated dependency information associated with `wpdtrt-contentsections`.
+For each plugin, `tests/bootstrap.php` is responsible for loading the plugin into the test WordPress environment. In order to test that the plugins are compatible, and dependencies are also loaded here.
+
+### Cause
+
+[TODO - check]
+
+When the unit tests run, the plugin and its dependencies are loaded.
+
+In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). Each dependency would bundle its own copy of DTRT WP Plugin, and so could use whichever version it required.
+
+In the WordPress test environment, each plugin is also loaded separately (via `test/bootstrap.php`), but the automated composer install only installs the DTRT WP Plugin dependency of the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) [TO CHECK].
+
+When plugins are loaded, the first one to use a version of `wpdtrt-plugin` will be the one that decides what is autoloaded [TO CHECK]. 
+
+Therefore if `wpdtrt-contentsections` is not updated __before__ `wpdtrt-anchorlinks`, an update of `wpdtrt-anchorlinks` will lock in the outdated dependency information associated with `wpdtrt-contentsections`.
 
 ## Solution
 
