@@ -53,7 +53,7 @@ Because Composer can only install one version of each package, it installs the n
 
 This means that the older version required by the dependent is not installed nor available:
 
-> DoTheRightThing\WPPlugin\r_1_4_14\Plugin' not found in /home/travis/build/dotherightthing/wpdtrt-gallery/vendor/dotherightthing/wpdtrt-contentsections/src/class-wpdtrt-contentsections-plugin.php
+> Fatal error: Class 'DoTheRightThing\WPPlugin\r_1_4_14\Plugin' not found in /home/travis/build/dotherightthing/wpdtrt-gallery/vendor/dotherightthing/wpdtrt-contentsections/src/class-wpdtrt-contentsections-plugin.php
 
 When the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is loaded and run, it will not be able to load the version of DTRT WP Plugin that is associated with it, if this is older than the version required by the *dependee*. The only version available is the one required by its *dependee*. If these versions are not the same, then an error will be thrown and PHPUnit will not be able to continue.
 
