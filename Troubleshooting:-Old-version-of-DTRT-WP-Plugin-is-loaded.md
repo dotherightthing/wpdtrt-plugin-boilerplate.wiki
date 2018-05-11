@@ -41,13 +41,15 @@ For each plugin, `tests/bootstrap.php` is responsible for loading the plugin int
 
 When the unit tests run, the plugin and its dependencies are loaded.
 
-In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). Each dependency would bundle its own copy of DTRT WP Plugin, and so could use whichever version it required.
+In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). In the WordPress test environment, each plugin is also loaded separately, via `test/bootstrap.php`.
 
-In the WordPress test environment, each plugin is also loaded separately (via `test/bootstrap.php`), but the automated composer install only installs the DTRT WP Plugin dependency of the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) [TODO CHECK].
+From Composer's perspective, there is only one `vendor` folder for the plugin package and only one version of DTRT WP Plugin can be installed in here.
 
-When plugins are loaded, the first one to use a version of `wpdtrt-plugin` will be the one that decides what is autoloaded [TODO CHECK]. 
+Normally this works fine, because each dependency bundles its own copy of DTRT WP Plugin, and so can use whichever version it requires.
 
-Therefore if `wpdtrt-contentsections` is not updated __before__ `wpdtrt-anchorlinks`, an update of `wpdtrt-anchorlinks` will lock in the outdated dependency information associated with `wpdtrt-contentsections`.
+But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) dictates which version of DTRT WP Plugin is used [because it is loaded first - TODO CHECK].
+
+This means that when the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is run, it cannot load the version of DTRT WP Plugin that is associated with it. The only version available is the one required by its *dependee*. If these versions are not the same, then an error will be thrown and PHPUnit will not be able to continue.
 
 ## Solution
 
@@ -55,4 +57,4 @@ When bulk updating plugins, update `wpdtrt-contentsections` and `wpdtrt-exif` fi
 
 ## Alternative Solution
 
-1. Check that [Private Packagist](https://packagist.com/) has the most recent copy.
+Check that [Private Packagist](https://packagist.com/) has the most recent copy.
