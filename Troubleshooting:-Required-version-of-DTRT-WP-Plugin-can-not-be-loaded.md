@@ -64,6 +64,4 @@ If this is not done, older versions of the dependencies will be locked in. To re
 3. Update the dependee version in `package.json`
 4. Update all versioned files: `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./` 
 
-## Alternative Solution
-
-It's also worth checking that [Private Packagist](https://packagist.com/) has the most recent copy. This information is pushed from Github to Private Packagist on push via a webhook.
+If this fails to resolve the problem, check that [Private Packagist](https://packagist.com/) has the most recent copy. This information is pushed from Github to Private Packagist on git push, via a webhook.
