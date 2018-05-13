@@ -57,7 +57,7 @@ When the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is loaded and r
 
 When bulk updating plugins, update `wpdtrt-contentsections` and `wpdtrt-exif` first.
 
-If this wasn't done, mismatched dependencies will be locked in, and you will need to update any dependees (`wpdtrt-anchorlinks` and `wpdtrt-gallery`) to get the latest changes.
+If this is not done, older versions of the dependencies will be locked in. To resolve this, update the lock files of any dependees (`wpdtrt-anchorlinks` and `wpdtrt-gallery`), to get the latest changes:
 
 1. Reset `composer.json` to remove any local changes
 2. Run `composer update` to update the `composer.lock` file with the latest versions of dependencies and download these
