@@ -60,7 +60,7 @@ When bulk updating plugins, update `wpdtrt-contentsections` and `wpdtrt-exif` fi
 If this wasn't done, mismatched dependencies will be locked in, and you will need to update any dependees (`wpdtrt-anchorlinks` and `wpdtrt-gallery`) to get the latest changes.
 
 1. Reset `composer.json` to remove any local changes
-2. Run `composer update` to update the `composer.lock` file with the latest versions of dependencies, and download these versions
+2. Run `composer update` to update the `composer.lock` file with the latest versions of dependencies and download these
 3. Update the dependee version in `package.json`
 4. Update all versioned files: `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./` 
 
