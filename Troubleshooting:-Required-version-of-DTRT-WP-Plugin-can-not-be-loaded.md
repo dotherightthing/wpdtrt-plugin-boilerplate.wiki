@@ -35,13 +35,9 @@ For example:
 * `wpdtrt-gallery` depends on `wpdtrt-contentsections`
 * `wpdtrt-weather` depends on `wpdtrt-exif`
 
-For each plugin, `tests/bootstrap.php` is responsible for loading the plugin into the test WordPress environment. In order to test that the plugins are compatible, and dependencies are also loaded here.
+In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). In the WordPress test environment, each plugin is also loaded separately, via `test/bootstrap.php`. Dependencies are also loaded here, to test compatibility.
 
 ### Cause
-
-When the unit tests run, the plugin and its dependencies are loaded.
-
-In a normal WordPress environment, each plugin would be loaded separately (DTRT WP Plugin uses TGMPA to manage this). In the WordPress test environment, each plugin is also loaded separately, via `test/bootstrap.php`.
 
 From Composer's perspective, there is only one `vendor` folder for the plugin package and only one version of DTRT WP Plugin can be installed in here.
 
