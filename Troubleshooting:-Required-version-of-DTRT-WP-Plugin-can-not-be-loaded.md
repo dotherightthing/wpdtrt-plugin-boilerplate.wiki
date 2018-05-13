@@ -57,12 +57,12 @@ When the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is loaded and r
 
 When bulk updating plugins, update `wpdtrt-contentsections` and `wpdtrt-exif` first.
 
-If this wasn't done, update the dependees `wpdtrt-anchorlinks` and `wpdtrt-gallery`:
+If this wasn't done, mismatched dependencies will be locked in, and you will need to update the `wpdtrt-anchorlinks` and `wpdtrt-gallery` dependees:
 
-1. Reset `composer.json`
-2. Run `composer update`
-3. Update the version in `package.json`
-4. `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./` 
+1. Reset `composer.json` to remove any local changes
+2. Run `composer update` to update the `composer.lock` file with the latest versions of dependencies, and download these versions
+3. Update the dependee version in `package.json`
+4. Update all versioned files: `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./` 
 
 ## Alternative Solution
 
