@@ -12,7 +12,8 @@ DTRT WP Plugin was created to power many plugins.
 
 The following plugins use [DTRT WP Plugin](https://github.com/dotherightthing/wpdtrt-plugin), and were generated using the [WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate).
 
-1. [DTRT Anchor Links](https://github.com/dotherightthing/wpdtrt-anchorlinks) [![GitHub release](https://img.shields.io/github/release/dotherightthing/wpdtrt-anchorlinks.svg)](https://github.com/dotherightthing/wpdtrt-anchorlinks/releases)
+1. [DTRT Anchor Links](https://github.com/dotherightthing/wpdtrt-anchorlinks)
+[![GitHub release](https://img.shields.io/github/release/dotherightthing/wpdtrt-anchorlinks.svg)](https://github.com/dotherightthing/wpdtrt-anchorlinks/releases)
 1. [DTRT Blocks](https://github.com/dotherightthing/wpdtrt-blocks)
 1. [DTRT Content Sections](https://github.com/dotherightthing/wpdtrt-contentsections)
 1. [DTRT EXIF](https://github.com/dotherightthing/wpdtrt-exif)
