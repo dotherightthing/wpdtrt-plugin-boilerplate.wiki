@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin uses a configuration array, separated into several different option types.
+DTRT Plugin uses a configuration array, separated into several different option types.
 
 ### Status
 

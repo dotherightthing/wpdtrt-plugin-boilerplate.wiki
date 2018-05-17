@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin supports display of a demo shortcode on the plugin settings page.
+DTRT Plugin supports display of a demo shortcode on the plugin settings page.
 
 ### Status
 

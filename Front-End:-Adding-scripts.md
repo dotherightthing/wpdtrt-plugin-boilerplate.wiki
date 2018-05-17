@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin handles loading of plugin JavaScript files.
+DTRT Plugin handles loading of plugin JavaScript files.
 
 ### Status
 

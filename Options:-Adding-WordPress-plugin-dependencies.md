@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin supports user-configurable plugin dependencies.
+DTRT Plugin supports user-configurable plugin dependencies.
 
 ### Status
 

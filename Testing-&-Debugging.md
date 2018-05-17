@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin supports common & best practice approaches to debugging and testing.
+DTRT Plugin supports common & best practice approaches to debugging and testing.
 
 ### Status
 

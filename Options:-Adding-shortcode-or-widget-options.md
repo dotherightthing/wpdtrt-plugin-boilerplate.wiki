@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin supports user-configurable shortcodes and widgets.
+DTRT Plugin supports user-configurable shortcodes and widgets.
 
 ### Status
 
