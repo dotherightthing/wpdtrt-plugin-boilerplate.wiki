@@ -31,10 +31,8 @@ DTRT WP Plugin uses Gulp and Travis build systems and provides several different
 1. Install (any new) PHP dependencies (Composer)
 2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
 3. Lint PHP and JavaScript code
-4. Generate PHP documentation
-5. Convert SCSS into CSS
-6. Watch for changes to files
-
+4. Generate PHP and JavaScript documentation
+5. Convert SCSS into CSS, and watch for future changes
 ```
 // from a generated 'child' plugin:
 $ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
@@ -85,7 +83,7 @@ $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd 
 1. Install (any new) PHP dependencies (Composer)
 2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
 3. Lint PHP and JavaScript code
-4. Generate PHP documentation
+4. Generate PHP and JavaScript documentation
 5. Convert SCSS into CSS
 6. Generate `./release.zip`
 
