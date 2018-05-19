@@ -22,7 +22,17 @@ Testing the plugin in a dedicated WordPress install prevents other plugins from 
 
 #### C) Unit tests
 
-Unit tests may be authored in `./tests/test-pluginname.php`. See the top of the generated file for some helpful resources.
+Unit tests may be authored in `./tests/test-pluginname.php`.
+
+Useful links:
+
+* http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/ - Links
+* http://richardsweeney.com/testing-integrations/
+* https://gist.github.com/benlk/d1ac0240ec7c44abd393 - Collection of notes on WP_UnitTestCase
+* https://core.trac.wordpress.org/browser/trunk/tests/phpunit/includes/factory.php
+* https://core.trac.wordpress.org/browser/trunk/tests/phpunit/includes/factory/
+* https://stackoverflow.com/questions/35442512/how-to-use-wp-unittestcase-go-to-to-simulate-current-pageclass-wp-unittest-factory-for-term.php
+* https://codesymphony.co/writing-wordpress-plugin-unit-tests/#object-factories
 
 ##### Automated testing (local)
 
