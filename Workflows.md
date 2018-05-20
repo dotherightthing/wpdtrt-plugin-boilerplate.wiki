@@ -59,23 +59,6 @@ $ phpunit
 
 *If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
 
-### Bump version
-
-__Requires: DTRT WP Plugin 1.4.5+__
-
-The root `package.json` is the canonical source for the current `version` of DTRT WP Plugin and its child plugins.
-
-1. manually update `version` field in the root copy of `package.json`
-2. automatically perform text replacements to reflect the new version:
-
-```
-// 2a. from DTRT WP Plugin
-$ gulp bump
-
-// 2b. or, from a generated 'child' plugin, which has DTRT WP Plugin as a dependency
-$ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
-```
-
 ### Add new features to DTRT Plugin
 
 1. Commit code and push to `wpdtrt-plugin`
@@ -91,6 +74,23 @@ $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd 
 5. Download the update: 
 ```
 composer update
+```
+
+### Bump version
+
+__Requires: DTRT WP Plugin 1.4.5+__
+
+The root `package.json` is the canonical source for the current `version` of DTRT WP Plugin and its child plugins.
+
+1. manually update `version` field in the root copy of `package.json`
+2. automatically perform text replacements to reflect the new version:
+
+```
+// 2a. from DTRT WP Plugin
+$ gulp bump
+
+// 2b. or, from a generated 'child' plugin, which has DTRT WP Plugin as a dependency
+$ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 
 ### Distribution
