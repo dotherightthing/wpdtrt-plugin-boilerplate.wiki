@@ -76,6 +76,22 @@ $ gulp bump
 $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 
+#### Add new features to DTRT Plugin
+
+1. Commit code and push to `wpdtrt-plugin`
+2. In child plugin, locate:
+```
+"dotherightthing/wpdtrt-plugin": "^1.0.0",
+```
+3. Change to:
+```
+"dotherightthing/wpdtrt-plugin": "dev-master",
+```
+4. Download the update: 
+```
+composer update
+```
+
 ### Distribution
 
 #### Run distribution build task
