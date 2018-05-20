@@ -79,7 +79,7 @@ $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd 
 #### Add new features to DTRT Plugin
 
 1. Commit code and push to `wpdtrt-plugin`
-2. In child plugin, locate:
+2. In the child plugin's `composer.json`, locate:
 ```
 "dotherightthing/wpdtrt-plugin": "^1.0.0",
 ```
