@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin handles loading of plugin Stylesheet files.
+DTRT WordPress Plugin Boilerplate handles loading of plugin Stylesheet files.
 
 ### Status
 

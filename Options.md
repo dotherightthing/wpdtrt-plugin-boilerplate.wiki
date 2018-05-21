@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin uses a configuration array, separated into several different option types.
+DTRT WordPress Plugin Boilerplate uses a configuration array, separated into several different option types.
 
 ### Status
 

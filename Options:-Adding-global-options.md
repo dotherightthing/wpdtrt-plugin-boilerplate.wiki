@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports user-configurable global options.
+DTRT WordPress Plugin Boilerplate supports user-configurable global options.
 
 ### Status
 

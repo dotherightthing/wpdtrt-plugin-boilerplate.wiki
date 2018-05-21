@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports display of a demo shortcode on the plugin settings page.
+DTRT WordPress Plugin Boilerplate supports display of a demo shortcode on the plugin settings page.
 
 ### Status
 

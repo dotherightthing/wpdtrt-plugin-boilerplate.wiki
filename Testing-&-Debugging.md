@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports common & best practice approaches to debugging and testing.
+DTRT WordPress Plugin Boilerplate supports common & best practice approaches to debugging and testing.
 
 ### Status
 

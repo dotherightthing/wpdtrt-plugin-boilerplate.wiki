@@ -35,23 +35,23 @@ For example:
 * `wpdtrt-gallery` depends on `wpdtrt-contentsections`
 * `wpdtrt-weather` depends on `wpdtrt-exif`
 
-In a normal WordPress environment, each plugin would be loaded separately (DTRT Plugin uses TGMPA to manage this). In the WordPress test environment, each plugin is also loaded separately, via `test/bootstrap.php`. Dependencies are also loaded here, to test compatibility.
+In a normal WordPress environment, each plugin would be loaded separately (DTRT WordPress Plugin Boilerplate uses TGMPA to manage this). In the WordPress test environment, each plugin is also loaded separately, via `test/bootstrap.php`. Dependencies are also loaded here, to test compatibility.
 
 ### Cause
 
-From Composer's perspective, there is only one `vendor` folder for the plugin package and only one version of DTRT Plugin can be installed in here.
+From Composer's perspective, there is only one `vendor` folder for the plugin package and only one version of DTRT WordPress Plugin Boilerplate can be installed in here.
 
-Normally this works fine, because each plugin is its own package, with its own dependencies and `vendor` folder. It bundles its own copy of DTRT Plugin, and so can use whichever version it requires.
+Normally this works fine, because each plugin is its own package, with its own dependencies and `vendor` folder. It bundles its own copy of DTRT WordPress Plugin Boilerplate, and so can use whichever version it requires.
 
-But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. Its dependents are dependents in the same package - not separate packages with their own `vendor` folders. They are *siblings* of DTRT Plugin and are loaded via `bootstrap.php`, which loads their WordPress root `.php` file directly from the Composer `vendor` folder. 
+But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. Its dependents are dependents in the same package - not separate packages with their own `vendor` folders. They are *siblings* of DTRT WordPress Plugin Boilerplate and are loaded via `bootstrap.php`, which loads their WordPress root `.php` file directly from the Composer `vendor` folder. 
 
-Because Composer can only install one version of each package, it installs the newer version required by the *dependee* [TODO CHECK], (newer if this was updated first, via `gulp bump`). The *dependee* also dictates which version of DTRT Plugin is used, because it is loaded first [TODO CHECK].
+Because Composer can only install one version of each package, it installs the newer version required by the *dependee* [TODO CHECK], (newer if this was updated first, via `gulp bump`). The *dependee* also dictates which version of DTRT WordPress Plugin Boilerplate is used, because it is loaded first [TODO CHECK].
 
 This means that the older version required by the dependent is not installed nor available:
 
 > Fatal error: Class 'DoTheRightThing\WPPlugin\r_1_4_14\Plugin' not found in /home/travis/build/dotherightthing/wpdtrt-gallery/vendor/dotherightthing/wpdtrt-contentsections/src/class-wpdtrt-contentsections-plugin.php
 
-When the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is loaded and run, it will not be able to load the version of DTRT Plugin that is associated with it, if this is older than the version required by the *dependee*. The only version available is the one required by its *dependee*. If these versions are not the same, then an error will be thrown and PHPUnit will not be able to continue.
+When the *dependent* (`wpdtrt-contentsections` or `wpdtrt-exif`) is loaded and run, it will not be able to load the version of DTRT WordPress Plugin Boilerplate that is associated with it, if this is older than the version required by the *dependee*. The only version available is the one required by its *dependee*. If these versions are not the same, then an error will be thrown and PHPUnit will not be able to continue.
 
 ## Solution
 

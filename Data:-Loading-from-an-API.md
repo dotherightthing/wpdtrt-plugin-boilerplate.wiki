@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports Ajax API requests.
+DTRT WordPress Plugin Boilerplate supports Ajax API requests.
 
 ### Status
 

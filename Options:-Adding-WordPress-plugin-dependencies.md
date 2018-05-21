@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports user-configurable plugin dependencies.
+DTRT WordPress Plugin Boilerplate supports user-configurable plugin dependencies.
 
 ### Status
 

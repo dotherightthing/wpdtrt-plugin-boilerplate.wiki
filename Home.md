@@ -1,4 +1,4 @@
-Welcome to the wpdtrt-plugin wiki!
+Welcome to the DTRT WordPress Plugin Boilerplate wiki!
 
 ## Background
 

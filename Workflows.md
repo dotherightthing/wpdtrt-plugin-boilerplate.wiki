@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin uses Gulp and Travis build systems and provides several different workflows.
+DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems and provides several different workflows.
 
 ### Status
 
@@ -41,7 +41,7 @@ $ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd .
 $ gulp dev
 ```
 
-### Add new features to DTRT Plugin
+### Add new features to DTRT WordPress Plugin Boilerplate
 
 1. Commit code and push to `wpdtrt-plugin`
 2. To test integration in a child plugin:
@@ -60,18 +60,18 @@ composer update
 
 ### Bump version
 
-__Requires: DTRT Plugin 1.4.5+__
+__Requires: DTRT WordPress Plugin Boilerplate 1.4.5+__
 
-The root `package.json` is the canonical source for the current `version` of DTRT Plugin and its child plugins.
+The root `package.json` is the canonical source for the current `version` of DTRT WordPress Plugin Boilerplate and its child plugins.
 
 1. manually update `version` field in the root copy of `package.json`
 2. automatically perform text replacements to reflect the new version:
 
 ```
-// 2a. from DTRT Plugin
+// 2a. from DTRT WordPress Plugin Boilerplate
 $ gulp bump
 
-// 2b. or, from a generated 'child' plugin, which has DTRT Plugin as a dependency
+// 2b. or, from a generated 'child' plugin, which has DTRT WordPress Plugin Boilerplate as a dependency
 $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
 

@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT Plugin supports user-configurable shortcodes and widgets.
+DTRT WordPress Plugin Boilerplate supports user-configurable shortcodes and widgets.
 
 ### Status
 
