@@ -5,7 +5,6 @@ DTRT Plugin supports common & best practice approaches to debugging and testing.
 ### Status
 
 * Stable @ 1.3.2
-* See also [Workflows](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Workflows)
 
 ***
 
@@ -25,6 +24,8 @@ Testing the plugin in a dedicated WordPress install prevents other plugins from 
 
 Unit tests may be authored in `./tests/test-pluginname.php`.
 
+##### Authoring unit tests
+
 Useful links:
 
 * http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/ - Links
@@ -37,6 +38,8 @@ Useful links:
 
 ##### Automated testing (local)
 
+WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
+
 Tests can be run as follows. Test results are output to the Terminal.
 
 ```
@@ -47,6 +50,24 @@ yarn install
 // run unit tests
 gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
 ```
+
+If tests cannot be run, you may need to set up the test suite again:
+
+Setup:
+
+```
+// Make mysqladmin available to install-wp-tests.sh
+// https://github.com/dotherightthing/wpdtrt-plugin/issues/68
+$ source ~/.bash_profile
+
+// Install WordPress Test Suite
+$ bash bin/install-wp-tests.sh YOUR_TESTING_DB_NAME YOUR_TESTING_DB_USERNAME YOUR_TESTING_DB_PASSWORD 127.0.0.1 latest
+
+// Run ./tests
+$ phpunit
+```
+
+*If you are still having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
 
 ##### Automated testing (CI server)
 
