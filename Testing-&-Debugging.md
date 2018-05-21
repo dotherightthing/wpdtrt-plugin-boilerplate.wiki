@@ -5,6 +5,7 @@ DTRT WP Plugin supports common & best practice approaches to debugging and testi
 ### Status
 
 * Stable @ 1.3.2
+* See also Workflows
 
 ***
 
