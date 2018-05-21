@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WP Plugin supports user-configurable taxonomies.
+DTRT Plugin supports user-configurable taxonomies.
 
 ### Status
 
