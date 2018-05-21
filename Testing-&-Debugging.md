@@ -115,4 +115,4 @@ Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
 
 ### Linting
 
-TODO (PHPDoc, Gulp, CS etc)
+TODO (PHPDoc, Gulp, JSLint, PHPCS etc)
