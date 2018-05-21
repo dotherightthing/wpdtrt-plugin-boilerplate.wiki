@@ -5,6 +5,7 @@ DTRT Plugin supports common & best practice approaches to debugging and testing.
 ### Status
 
 * Stable @ 1.3.2
+* Add information on Linting
 
 ***
 
