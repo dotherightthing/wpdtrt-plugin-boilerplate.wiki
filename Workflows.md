@@ -41,24 +41,6 @@ $ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd .
 $ gulp dev
 ```
 
-#### Run unit tests
-
-WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
-
-```
-// Make mysqladmin available to install-wp-tests.sh
-// https://github.com/dotherightthing/wpdtrt-plugin/issues/68
-$ source ~/.bash_profile
-
-// Install WordPress Test Suite
-$ bash bin/install-wp-tests.sh YOUR_TESTING_DB_NAME YOUR_TESTING_DB_USERNAME YOUR_TESTING_DB_PASSWORD 127.0.0.1 latest
-
-// Run ./tests
-$ phpunit
-```
-
-*If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
-
 ### Add new features to DTRT Plugin
 
 1. Commit code and push to `wpdtrt-plugin`
