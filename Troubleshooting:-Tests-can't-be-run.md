@@ -5,7 +5,7 @@
 ## Trigger
 
 ```
-gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
 ## Error message
@@ -26,4 +26,4 @@ This error indicates that the test framework has not been installed, and the tes
 
 ## Solution
 
-Follow the steps to [Run unit tests](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Workflows#run-unit-tests).
+Follow the steps to [Run unit tests](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Workflows#run-unit-tests).

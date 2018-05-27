@@ -20,9 +20,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 
 * What: Global options available anywhere in the Plugin
 * Format: An array of options, each describing a form input for data display and collection
-* Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php)
+* Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/wpdtrt-plugin-boilerplate.php)
 * Updates: Updated via user input on plugin options page
-* See: [Options: Add a global option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-global-option)
+* See: [Options: Add a global option](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Options:-Add-a-global-option)
 
 ### Plugin dependencies
 
@@ -30,9 +30,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 
 * What: WordPress plugin dependencies required by the Plugin
 * Format: An array of [TGMPA dependencies](http://tgmpluginactivation.com/configuration/), each describing a source repository
-* Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php) (config object)
-* Updates: Set in [class-wpdtrt-pluginname-plugin](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/src/class-wpdtrt-test-plugin.php) (`set_plugin_dependency()` in `wp_setup()`)
-* See: [Options: Add a WordPress plugin dependency](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-WordPress-plugin-dependency)
+* Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/wpdtrt-plugin-boilerplate.php) (config object)
+* Updates: Set in [class-wpdtrt-plugin-boilerplatename-plugin](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/src/class-wpdtrt-test-plugin.php) (`set_plugin_dependency()` in `wp_setup()`)
+* See: [Options: Add a WordPress plugin dependency](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Options:-Add-a-WordPress-plugin-dependency)
 
 ### Instance Options
 
@@ -40,9 +40,9 @@ Various options are stored in a single, multidimensional `$options` array, which
 
 * What: Widget & Shortcode options
 * Format: An array of options, each describing a form input for data display and collection
-* Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/wpdtrt-plugin.php)
+* Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/wpdtrt-plugin-boilerplate.php)
 * Updates: Updated via user input on widget screen, and coded shortcode options
-* See: [Options: Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Options:-Add-a-shortcode-or-widget-option)
+* See: [Options: Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Options:-Add-a-shortcode-or-widget-option)
 
 ### Plugin data
 
@@ -50,7 +50,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 
 * What: API response
 * Format: JSON
-* Defaults: Set in [class-wpdtrt-pluginname-plugin](https://github.com/dotherightthing/wpdtrt-plugin/blob/master/src/class-wpdtrt-test-plugin.php) (`get_api_data()`)
+* Defaults: Set in [class-wpdtrt-plugin-boilerplatename-plugin](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/src/class-wpdtrt-test-plugin.php) (`get_api_data()`)
 * Updates: Updated via repeat calls to the API after a timeout (via options page)
 * See: -
 

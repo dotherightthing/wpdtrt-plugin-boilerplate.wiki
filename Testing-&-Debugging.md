@@ -15,7 +15,7 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 
 #### A) Demo shortcode
 
-The [demo shortcode](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Settings-page:-Add-a-demo-shortcode) can also be useful in checking that different shortcode arguments and combinations generate the correct output.
+The [demo shortcode](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Settings-page:-Add-a-demo-shortcode) can also be useful in checking that different shortcode arguments and combinations generate the correct output.
 
 #### B) Manual testing
 
@@ -49,7 +49,7 @@ composer install
 yarn install 
 
 // run unit tests
-gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
 If tests cannot be run, you may need to set up the test suite again:
@@ -58,7 +58,7 @@ Setup:
 
 ```
 // Make mysqladmin available to install-wp-tests.sh
-// https://github.com/dotherightthing/wpdtrt-plugin/issues/68
+// https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/68
 $ source ~/.bash_profile
 
 // Install WordPress Test Suite

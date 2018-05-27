@@ -14,9 +14,9 @@ DTRT WordPress Plugin Boilerplate supports user-configurable global options.
 
 The option array describes an input field which will be used to set a value on the plugin options page in WordPress admin.
 
-Input field types are self-documented in [./views/form-element-*.php](https://github.com/dotherightthing/wpdtrt-plugin/tree/master/views).
+Input field types are self-documented in [./views/form-element-*.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/tree/master/views).
 
-If you would rather author this value from a widget or shortcode, please see [Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin/wiki/Add-a-shortcode-or-widget-option/).
+If you would rather author this value from a widget or shortcode, please see [Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Add-a-shortcode-or-widget-option/).
 
 Example from [./wpdtrt-exif.php](https://github.com/dotherightthing/wpdtrt-exif/blob/master/wpdtrt-exif.php)
 

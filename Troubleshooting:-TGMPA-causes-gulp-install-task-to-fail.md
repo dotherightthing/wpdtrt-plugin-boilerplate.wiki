@@ -6,7 +6,7 @@
 ## Trigger
 
 ```
-gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./  
+gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  
 ```
 
 ## Error message
@@ -25,7 +25,7 @@ DTRT WordPress Plugin Boilerplate uses TGMPA to specify plugin dependencies when
 
 ### Cause
 
-TGMPA has a known issue with its autoloading. The code within the autoloaded files appears to assume that it will be run within a WordPress environment. This doesn't happen until the PHPUnit step of the build, so TGMPA fails, taking out PHPDoc in the process. See [TGMPA: Fatal error when using composer](https://github.com/TGMPA/TGM-Plugin-Activation/issues/236) and [DTRT WordPress Plugin Boilerplate: PHPDoc fails due to TGMPA](https://github.com/dotherightthing/wpdtrt-plugin/issues/12).
+TGMPA has a known issue with its autoloading. The code within the autoloaded files appears to assume that it will be run within a WordPress environment. This doesn't happen until the PHPUnit step of the build, so TGMPA fails, taking out PHPDoc in the process. See [TGMPA: Fatal error when using composer](https://github.com/TGMPA/TGM-Plugin-Activation/issues/236) and [DTRT WordPress Plugin Boilerplate: PHPDoc fails due to TGMPA](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/12).
 
 ### Workaround
 
@@ -52,4 +52,4 @@ Gulp orchestrates the plugin build and runs the composer install early on, unins
 1. Delete the `vendor` folder: `rm -rf vendor`
 2. Download dependencies and update the lock file: `composer update`
 3. Install build dependencies: `yarn install`
-4. Install plugin dependencies: `gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./`
+4. Install plugin dependencies: `gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./`

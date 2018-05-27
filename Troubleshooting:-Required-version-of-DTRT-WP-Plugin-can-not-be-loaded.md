@@ -6,7 +6,7 @@
 
 ## Trigger
 
-1. `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./  `
+1. `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  `
 2. Commit
 3. Push to Github
 4. Travis runs
@@ -62,6 +62,6 @@ If this is not done, older versions of the dependencies will be locked in. To re
 1. Reset `composer.json` to remove any local changes
 2. Run `composer update` to update the `composer.lock` file with the latest versions of dependencies and download these
 3. Update the dependee version in `package.json`
-4. Update all versioned files: `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./` 
+4. Update all versioned files: `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./` 
 
 If this fails to resolve the problem, check that [Private Packagist](https://packagist.com/) has the most recent copy. This information is pushed from Github to Private Packagist on git push, via a webhook.

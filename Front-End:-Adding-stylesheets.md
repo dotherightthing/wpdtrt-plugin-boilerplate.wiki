@@ -26,5 +26,5 @@ composer install
 yarn install 
 
 // compile SCSS to CSS
-gulp css --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+gulp css --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```

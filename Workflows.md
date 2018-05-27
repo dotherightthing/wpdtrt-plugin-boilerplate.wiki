@@ -35,7 +35,7 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems and provide
 5. Convert SCSS into CSS, and watch for future changes
 ```
 // from a generated 'child' plugin:
-$ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+$ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 
 // from this plugin
 $ gulp dev
@@ -43,15 +43,15 @@ $ gulp dev
 
 ### Add new features to DTRT WordPress Plugin Boilerplate
 
-1. Commit code and push to `wpdtrt-plugin`
+1. Commit code and push to `wpdtrt-plugin-boilerplate`
 2. To test integration in a child plugin:
 3. Locate `composer.json`:
 ```
-"dotherightthing/wpdtrt-plugin": "^1.0.0",
+"dotherightthing/wpdtrt-plugin-boilerplate": "^1.0.0",
 ```
 4. Change to:
 ```
-"dotherightthing/wpdtrt-plugin": "dev-master",
+"dotherightthing/wpdtrt-plugin-boilerplate": "dev-master",
 ```
 5. Download the update: 
 ```
@@ -72,7 +72,7 @@ The root `package.json` is the canonical source for the current `version` of DTR
 $ gulp bump
 
 // 2b. or, from a generated 'child' plugin, which has DTRT WordPress Plugin Boilerplate as a dependency
-$ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+$ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
 ### Distribution
@@ -88,7 +88,7 @@ $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd 
 
 ```
 // from a generated 'child' plugin:
-$ gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin/gulpfile.js --cwd ./
+$ gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 
 // from this plugin
 $ gulp dist
