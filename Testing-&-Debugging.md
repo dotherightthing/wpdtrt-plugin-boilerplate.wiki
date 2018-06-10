@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 
 ### Status
 
-* Stable @ 1.3.2
+* Stable @ 1.4.25
 * Add information on Linting
 
 ***
@@ -51,6 +51,7 @@ $ export WPUNIT_DB_USER="foo"
 $ export WPUNIT_DB_PASS="bar"
 $ export WPUNIT_DB_HOST="127.0.0.1"
 ```
+
 ###### Running tests
 
 Tests can be run as follows. Test results are output to the Terminal.
@@ -69,11 +70,8 @@ gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpf
 If tests cannot be run, you may need to set up the test suite again:
 
 ```
-
-
-// Update shell
-// to make environmental variables available to bin/install-wp-tests.sh
-// (PATH to mysqladmin, WPUNIT_DB_USER, WPUNIT_DB_PASS, WPUNIT_DB_HOST)
+// Update shell to make environmental variables available to bin/install-wp-tests.sh
+// (mysqladmin PATH, WPUNIT_DB_USER, WPUNIT_DB_PASS, WPUNIT_DB_HOST)
 // https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/68
 $ source ~/.bash_profile
 
