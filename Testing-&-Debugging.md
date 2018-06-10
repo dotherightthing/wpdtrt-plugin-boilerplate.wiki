@@ -41,28 +41,44 @@ Useful links:
 
 WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
 
+###### Environmental variables (1.4.25)
+
+Add your local MySQL credentials to your bash profile, to avoid storing multiple copies of sensitive information.
+
+```
+$ sudo nano ~/.bash_profile
+$ export WPUNIT_DB_USER="foo"
+$ export WPUNIT_DB_PASS="bar"
+$ export WPUNIT_DB_HOST="127.0.0.1"
+```
+###### Running tests
+
 Tests can be run as follows. Test results are output to the Terminal.
 
 ```
-// setup (if not run already)
+// Setup (if not run already)
 composer install
 yarn install 
 
-// run unit tests
+// Run ./tests
 gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
+###### Reinstalling the WPUnit test suite (1.4.25)
+
 If tests cannot be run, you may need to set up the test suite again:
 
-Setup:
-
 ```
-// Make mysqladmin available to install-wp-tests.sh
+
+
+// Update shell
+// to make environmental variables available to bin/install-wp-tests.sh
+// (PATH to mysqladmin, WPUNIT_DB_USER, WPUNIT_DB_PASS, WPUNIT_DB_HOST)
 // https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/68
 $ source ~/.bash_profile
 
 // Install WordPress Test Suite
-$ bash bin/install-wp-tests.sh YOUR_TESTING_DB_NAME YOUR_TESTING_DB_USERNAME YOUR_TESTING_DB_PASSWORD 127.0.0.1 latest
+$ gulp wpunit_install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 
 // Run ./tests
 $ phpunit

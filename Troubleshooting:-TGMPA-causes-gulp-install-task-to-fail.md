@@ -1,12 +1,13 @@
 ## Status
 
 * Added @ 1.4.14
+* TODO - Out of date @ 1.4.24 
 * Resolves local install issue with [DTRT Gallery](https://github.com/dotherightthing/wpdtrt-gallery/)
 
 ## Trigger
 
 ```
-gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  
+gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  
 ```
 
 ## Error message
@@ -52,4 +53,4 @@ Gulp orchestrates the plugin build and runs the composer install early on, unins
 1. Delete the `vendor` folder: `rm -rf vendor`
 2. Download dependencies and update the lock file: `composer update`
 3. Install build dependencies: `yarn install`
-4. Install plugin dependencies: `gulp install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./`
+4. Install plugin dependencies: `gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./`

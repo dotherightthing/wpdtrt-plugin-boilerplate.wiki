@@ -27,5 +27,5 @@ This error indicates that the TGMPA plugin loader dependency is missing.
 Reinstall the TGMPA dependency by running the following workflow:
 
 ```
-gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```

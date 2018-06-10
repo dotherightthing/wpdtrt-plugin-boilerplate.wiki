@@ -5,6 +5,7 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems and provide
 ### Status
 
 * Stable @ 1.3.2
+* TODO - Out of date @ 1.4.25 - workflows now combined
 * Needs further documentation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
 * Builds are long running and require optimisation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
 
@@ -35,10 +36,10 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems and provide
 5. Convert SCSS into CSS, and watch for future changes
 ```
 // from a generated 'child' plugin:
-$ gulp dev --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+$ gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 
 // from this plugin
-$ gulp dev
+$ gulp
 ```
 
 ### Add new features to DTRT WordPress Plugin Boilerplate
@@ -88,8 +89,8 @@ $ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfi
 
 ```
 // from a generated 'child' plugin:
-$ gulp dist --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+$ gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 
 // from this plugin
-$ gulp dist
+$ gulp
 ```
