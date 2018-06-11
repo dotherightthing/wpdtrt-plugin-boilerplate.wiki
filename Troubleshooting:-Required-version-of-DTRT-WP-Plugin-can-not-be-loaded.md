@@ -6,7 +6,7 @@
 
 ## Trigger
 
-1. `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  `
+1. `gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  `
 2. Commit
 3. Push to Github
 4. Travis runs
@@ -45,7 +45,7 @@ Normally this works fine, because each plugin is its own package, with its own d
 
 But in the test environment, the *dependee* (`wpdtrt-anchorlinks` or `wpdtrt-gallery`) is the plugin package. Its dependents are dependents in the same package - not separate packages with their own `vendor` folders. They are *siblings* of DTRT WordPress Plugin Boilerplate and are loaded via `bootstrap.php`, which loads their WordPress root `.php` file directly from the Composer `vendor` folder. 
 
-Because Composer can only install one version of each package, it installs the newer version required by the *dependee* [TODO CHECK], (newer if this was updated first, via `gulp bump`). The *dependee* also dictates which version of DTRT WordPress Plugin Boilerplate is used, because it is loaded first [TODO CHECK].
+Because Composer can only install one version of each package, it installs the newer version required by the *dependee* [TODO CHECK], (newer if this was updated first, via `gulp version`). The *dependee* also dictates which version of DTRT WordPress Plugin Boilerplate is used, because it is loaded first [TODO CHECK].
 
 This means that the older version required by the dependent is not installed nor available:
 
@@ -62,6 +62,6 @@ If this is not done, older versions of the dependencies will be locked in. To re
 1. Reset `composer.json` to remove any local changes
 2. Run `composer update` to update the `composer.lock` file with the latest versions of dependencies and download these
 3. Update the dependee version in `package.json`
-4. Update all versioned files: `gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./` 
+4. Update all versioned files: `gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./` 
 
 If this fails to resolve the problem, check that [Private Packagist](https://packagist.com/) has the most recent copy. This information is pushed from Github to Private Packagist on git push, via a webhook.

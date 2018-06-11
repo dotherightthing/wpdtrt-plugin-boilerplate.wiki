@@ -70,10 +70,10 @@ The root `package.json` is the canonical source for the current `version` of DTR
 
 ```
 // 2a. from DTRT WordPress Plugin Boilerplate
-$ gulp bump
+$ gulp version
 
 // 2b. or, from a generated 'child' plugin, which has DTRT WordPress Plugin Boilerplate as a dependency
-$ gulp bump --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+$ gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
 ### Distribution
