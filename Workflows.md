@@ -76,9 +76,26 @@ $ gulp version
 $ gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
-### Distribution
+### Release an update to a generated plugin
 
-#### Run distribution build task
+1. Commit changes
+2. Update version in `package.json`
+3. `composer update dotherightthing/wpdtrt-plugin-boilerplate`
+4. `composer update dotherightthing/wpdtrt-DEPENDENCY-NAME`
+5. Update TGMPA required versions to match those of `wpdtrt-DEPENDENCY-NAME`s
+6. `gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./`
+7. Update `readme.txt`:
+```
+* Update wpdtrt-plugin-boilerplate to n.n.n
+* Sync with generator-wpdtrt-plugin-boilerplate n.n.n 
+* Other changes..
+```
+8. Commit with message referencing release issue
+9. Push.
+10. If tests pass, and log is clear, tag and push again.
+11. Update Github Release
+
+### Run build task
 
 1. Install (any new) PHP dependencies (Composer)
 2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
