@@ -56,7 +56,7 @@ $ gulp
 ```
 5. Download the update: 
 ```
-composer update
+composer update dotherightthing/wpdtrt-plugin-boilerplate
 ```
 
 ### Bump version
