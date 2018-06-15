@@ -22,7 +22,7 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems and provide
 
 ### Set up a new plugin
 
-1. [Install and run the WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation).
+1. [Install and run the DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation).
 2. Run build task
 
 ### Run build task
