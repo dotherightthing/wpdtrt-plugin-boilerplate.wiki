@@ -24,7 +24,23 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems and provide
 ### Set up a new plugin
 
 1. [Install and run the WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation).
-2. Run build task - see below
+2. Run build task
+
+### Run build task
+
+1. Install (any new) PHP dependencies (Composer)
+2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
+3. Lint SCSS, PHP and JavaScript code
+4. Generate PHP and JavaScript documentation
+5. Convert SCSS into CSS
+
+```
+// from a generated 'child' plugin:
+$ gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+
+// from this plugin
+$ gulp
+```
 
 ### Add new features to DTRT WordPress Plugin Boilerplate
 
@@ -78,20 +94,3 @@ $ gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gul
 9. Push.
 10. If tests pass, and log is clear, tag and push again.
 11. Update Github Release
-
-### Run build task
-
-1. Install (any new) PHP dependencies (Composer)
-2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
-3. Lint PHP and JavaScript code
-4. Generate PHP and JavaScript documentation
-5. Convert SCSS into CSS
-6. Generate `./release.zip`
-
-```
-// from a generated 'child' plugin:
-$ gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
-
-// from this plugin
-$ gulp
-```
