@@ -6,7 +6,7 @@
 
 1. Navigate to the WordPress Plugins page.
 2. Begin installing or updating `wpdtrt-` plugins
-3. http://dontbelievethehype2.dan/wp-admin/plugins.php?page=tgmpa-install-plugins&plugin_status=install
+3. You are forwarded to http://dontbelievethehype2.dan/wp-admin/plugins.php?page=tgmpa-install-plugins&plugin_status=install
 
 ## Error message
 
