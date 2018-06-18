@@ -61,28 +61,17 @@ Tests can be run as follows. Test results are output to the Terminal.
 composer install
 yarn install 
 
-// Run ./tests
-gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+// Set up test suite & run ./tests
+gulp unit_test --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+
+// Only set up test suite
+gulp wpunit_install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+
+// Only run ./tests
+gulp wpunit_run --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
 ```
 
-###### Reinstalling the WPUnit test suite (1.4.25)
-
-If tests cannot be run, you may need to set up the test suite again:
-
-```
-// Update shell to make environmental variables available to bin/install-wp-tests.sh
-// (mysqladmin PATH, WPUNIT_DB_USER, WPUNIT_DB_PASS, WPUNIT_DB_HOST)
-// https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/68
-$ source ~/.bash_profile
-
-// Install WordPress Test Suite
-$ gulp wpunit_install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
-
-// Run ./tests
-$ phpunit
-```
-
-*If you are still having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
+*If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
 
 ##### Automated testing (CI server)
 
