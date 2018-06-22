@@ -1,12 +1,11 @@
 ## Status
 
-* Added @ 1.3.6
-* Updated @ 1.4.15
+* Stable @ 1.4.26
 * Revisit [TODO CHECK]
 
 ## Trigger
 
-1. `gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./  `
+1. `yarn run version`
 2. Commit
 3. Push to Github
 4. Travis runs
@@ -65,6 +64,6 @@ If this is not done, older versions of the dependencies will be locked in. To re
     2. `wpdtrt-gallery`: run `composer update dotherightthing/wpdtrt-contentsections`
     3. `wpdtrt-weather`: run `composer update dotherightthing/wpdtrt-exif`
 3. Update the dependee version in `package.json`
-4. Update all versioned files: `gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./` 
+4. Update all versioned files: `yarn run version` 
 
 If this fails to resolve the problem, check that [Private Packagist](https://packagist.com/) has the most recent copy. This information is pushed from Github to Private Packagist on git push, via a webhook.

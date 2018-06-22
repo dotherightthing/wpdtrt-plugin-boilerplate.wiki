@@ -1,11 +1,11 @@
 ## Status
 
-* Added @ 1.3.6
+* Stable @ 1.4.26
 
 ## Trigger
 
 ```
-gulp phpunit --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+yarn run test
 ```
 
 ## Error message

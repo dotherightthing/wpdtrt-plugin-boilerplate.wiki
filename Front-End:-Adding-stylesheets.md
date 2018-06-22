@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate handles loading of plugin Stylesheet files.
 
 ### Status
 
-* Stable @ 1.3.2
+* Stable @ 1.4.26
 * Needs further documentation re loading of additional stylesheets
 
 ***
@@ -25,6 +25,5 @@ To regenerate `./css/frontend.css` and `./css/backend.css`
 composer install
 yarn install 
 
-// compile SCSS to CSS
-gulp css --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+yarn run compile
 ```

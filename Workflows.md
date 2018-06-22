@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems. Common wor
 
 ### Status
 
-* Stable @ 1.4.25
+* Stable @ 1.4.26
 * Needs further documentation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
 * Builds are long running and require optimisation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
 
@@ -34,11 +34,7 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems. Common wor
 5. Convert SCSS into CSS
 
 ```
-// From DTRT WordPress Plugin Boilerplate
-$ gulp
-
-// From a plugin generated using DTRT WordPress Plugin Boilerplate Generator
-$ gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+$ yarn run build
 ```
 
 ### Add new features to DTRT WordPress Plugin Boilerplate
@@ -68,11 +64,7 @@ The root `package.json` is the canonical source for the current `version` of DTR
 2. automatically perform text replacements to reflect the new version:
 
 ```
-// From DTRT WordPress Plugin Boilerplate
-$ gulp version
-
-// From a plugin generated using DTRT WordPress Plugin Boilerplate Generator
-$ gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+$ yarn run version
 ```
 
 ### Release an update to a generated plugin
@@ -82,7 +74,7 @@ $ gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gul
 3. `composer update dotherightthing/wpdtrt-plugin-boilerplate`
 4. `composer update dotherightthing/wpdtrt-DEPENDENCY-NAME`
 5. Update TGMPA required versions to match those of `wpdtrt-DEPENDENCY-NAME`s
-6. `gulp version --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./`
+6. `yarn run version`
 7. Update `readme.txt`:
 ```
 * Update wpdtrt-plugin-boilerplate to n.n.n

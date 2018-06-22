@@ -1,6 +1,6 @@
 ## Status
 
-* Added @ 1.3.6
+* Added @ 1.4.26
 * Needs further documentation: `[reference needed]`
 
 ## Trigger
@@ -27,5 +27,5 @@ This error indicates that the TGMPA plugin loader dependency is missing.
 Reinstall the TGMPA dependency by running the following workflow:
 
 ```
-gulp --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+yarn run build
 ```

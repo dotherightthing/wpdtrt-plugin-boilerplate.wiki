@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 
 ### Status
 
-* Stable @ 1.4.25
+* Stable @ 1.4.26
 * Add information on Linting
 
 ***
@@ -60,15 +60,10 @@ Tests can be run as follows. Test results are output to the Terminal.
 // Setup (if not run already)
 composer install
 yarn install 
+yarn run build
 
-// Set up test suite & run ./tests
-gulp unit_test --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
-
-// Only set up test suite
-gulp wpunit_install --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
-
-// Only run ./tests
-gulp wpunit_run --gulpfile ./vendor/dotherightthing/wpdtrt-plugin-boilerplate/gulpfile.js --cwd ./
+// Run tests
+yarn run test
 ```
 
 *If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
