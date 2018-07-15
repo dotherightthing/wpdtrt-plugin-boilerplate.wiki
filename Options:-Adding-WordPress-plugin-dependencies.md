@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate supports user-configurable plugin dependencies
 
 ### Status
 
-* Stable @ 1.4.38
+* Stable @ 1.4.39
 * Needs further documentation and testing re adding 3rd party styles and scripts.
 * PHPUnit has a conflict when loading plugins with autoloaders (as MU plugins)
 
@@ -48,6 +48,6 @@ Adding the plugin as a Composer dev dependency makes it available in a semi or f
 
 Adding the plugin as a WordPress dependency registers it with TGMPA ([TGM Plugin Activation](http://tgmpluginactivation.com/)). This enables a notification and install/update flow in WP Admin.
 
-This information is also used to load file for unit testing.
+This information is also used to load files for unit testing.
 
 The additional description describes why the dependency is necessary.
