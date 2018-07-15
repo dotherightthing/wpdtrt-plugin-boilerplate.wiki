@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate supports user-configurable plugin dependencies
 
 ### Status
 
-* Stable @ 1.4.6
+* Stable @ 1.4.38
 * Needs further documentation and testing re adding 3rd party styles and scripts.
 * PHPUnit has a conflict when loading plugins with autoloaders (as MU plugins)
 
@@ -12,142 +12,42 @@ DTRT WordPress Plugin Boilerplate supports user-configurable plugin dependencies
 
 ## Usage
 
-### 1. Add the plugin as a TGMPA dependency
-
-This will prompt the user to install the plugin, within WordPress admin, using http://tgmpluginactivation.com/
-
-#### A. Config approach
-
-Example from [./wpdtrt-gallery.php](https://github.com/dotherightthing/wpdtrt-gallery/blob/9c0dec0edcb3adbc741a2809dab2fd6ddab92ac6/wpdtrt-gallery.php#L184-L194)
-
-```
-    $wpdtrt_gallery_plugin = new WPDTRT_Gallery_Plugin(
-      array(
-        ...
-        'plugin_dependencies' => array(
-          // Dependency: Gallery viewer is initialised as sections are scrolled into view
-          array(
-            'name'          => 'DTRT Content Sections',
-            'slug'          => 'wpdtrt-contentsections',
-            'source'        => 'https://github.com/dotherightthing/wpdtrt-contentsections/releases/download/0.0.1/release.zip',
-            'version'       => '0.0.1',
-            'external_url'  => 'https://github.com/dotherightthing/wpdtrt-contentsections',
-            'required'      => true,
-          ),
-          ...
-        )
-      )
-    );
-```
-
-#### B. Class approach
-
-Example from [./src/class-wpdtrt-tourdates-plugin](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/src/class-wpdtrt-tourdates-plugin.php#L52-L62)
-
-```
-    protected function wp_setup() {
-
-		parent::set_plugin_dependency(
-			array(
-				'name'      => 'Ambrosite Next/Previous Post Link Plus',
-				'slug'      => 'ambrosite-nextprevious-post-link-plus',
-				'required'  => true
-			)
-		);
-
-    	parent::wp_setup();
-```
-
-Example from [.//src/class-wpdtrt-gallery-plugin.php](https://github.com/dotherightthing/wpdtrt-gallery/blob/9c0dec0edcb3adbc741a2809dab2fd6ddab92ac6/src/class-wpdtrt-gallery-plugin.php#L50-L65)
-
-```
-    protected function wp_setup() {
-
-        parent::set_plugin_dependency(
-            array(
-                'name'      => 'DTRT EXIF',
-                'slug'      => 'wpdtrt-exif',
-                'required'  => true
-            ),
-            array(
-                'name'      => 'Regenerate Thumbnails',
-                'slug'      => 'regenerate-thumbnails',
-                'required'  => false
-            )
-        );
-
-    	parent::wp_setup();
-```
-
-### 2. Make the plugin available locally
-
-Adding the plugin as a Composer dev dependency makes it available in a semi or fully automated testing environment.
-
-Example from [./composer.json](https://github.com/dotherightthing/wpdtrt-tourdates/blob/eccf36b93f2342a04dca6a227ea0f303033bc728/composer.json#L19-L22)
+Example from `./composer.json`:
 
 ```
     "require-dev": {
-        "ambrosite/nextprevious-post-link-plus": "2.4.*"
+        ...
+        "dotherightthing/wpdtrt-contentsections": "^0.1.7",
+        "wpackagist-plugin/ambrosite-nextprevious-post-link-plus": "2.4.*"
+    },
+    "extras": {
+        "require-wp": [
+            {
+                "name": "DTRT Content Sections",
+                "host": "github",
+                "repository": "dotherightthing/wpdtrt-contentsections",
+                "file": "wpdtrt-contentsections.php",
+                "description": "The gallery viewer is initialised as these are scrolled into view"
+            },
+            {
+                "name": "Ambrosite Next/Previous Post Link Plus",
+                "host": "wpackagist",
+                "repository": "wpackagist-plugin/ambrosite-nextprevious-post-link-plus",
+                "file": "ambrosite-post-link-plus.php",
+                "description": "Provides the base for the bicycle navigation"
+            }
+        ]
     },
 ```
 
-As the plugin is intended to be installed via WordPress rather than Composer, it is likely not listed on Packagist.org. If the plugin is listed on the [WordPress Plugin Repository](https://wordpress.org/plugins/) the source code will be stored in SVN, rather than a Git-based VCS such as e.g. Github. Make Composer aware of the source by adding a custom package in Private Packagist, or to the `repositories` section of `composer.json`.
+### `require-dev`
 
-Example from the `wpdtrt-tourdates` mirror on [packagist.com](https://packagist.com/orgs/dotherightthing/packages/139748/)
+Adding the plugin as a Composer dev dependency makes it available in a semi or fully automated unit testing environment.
 
-```
-{
-    "type": "package",
-    "package": {
-        "name": "ambrosite/nextprevious-post-link-plus",
-        "version": "2.4.0",
-        "source": {
-            "type": "svn",
-            "url": "https://plugins.svn.wordpress.org/ambrosite-nextprevious-post-link-plus/",
-            "reference": "trunk/"
-        }
-    }
-}
-```
+### `require-wp`
 
-### 3. Load the plugin during automated unit tests
+Adding the plugin as a WordPress dependency registers it with TGMPA ([TGM Plugin Activation](http://tgmpluginactivation.com/)). This enables a notification and install/update flow in WP Admin.
 
-The additional `CONSTANT` tells `pluginroot.php` where to find Composer's `autoload.php`.
+This information is also used to load file for unit testing.
 
-```
-/**
- * Manually load the plugin being tested, and any dependencies.
- */
-function _manually_load_plugin() {
-  require dirname( dirname( __FILE__ ) ) . '/wpdtrt-tourdates.php';
-
-  if ( !defined( 'PLUGINNAME_TEST_DEPENDENCY' ) ) {
-    define( 'PLUGINNAME_TEST_DEPENDENCY', true );
-  }
-
-  require dirname( dirname( __FILE__ ) ) . '/vendor/vendorname/pluginname/pluginroot.php';
-}
-
-tests_add_filter( 'muplugins_loaded', '_manually_load_plugin' );
-```
-
-### 4. Document the dependency
-
-Example from [./tests/test-wpdtrt-tourdates.php](https://github.com/dotherightthing/wpdtrt-tourdates/blob/7dcbeef5eba3ed06c8e2b3114eb23979dd946aaa/tests/test-wpdtrt-tourdates.php#L548-L552)
-
-```
-	/**
-	 * Test tourdiaries post type navigation
-	 * 	Note: ambrosite-nextprevious-post-link-plus is loaded in bootstrap.php
-	 */
-	public function test_post_navigation() {
-```
-
-Example from [./README.md](https://github.com/dotherightthing/wpdtrt-anchorlinks/blob/master/README.md)
-
-```
-## Dependencies
-
-1. Pinning & scrolling is in addition to the anchor links generated by [Better Anchor Links](https://wordpress.org/plugins/better-anchor-links/).
-1. Scroll targets are generated by [DTRT Content Sections](https://github.com/dotherightthing/wpdtrt-contentsections).
-```
+The additional description describes why the dependency is necessary.
