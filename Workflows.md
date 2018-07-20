@@ -64,8 +64,8 @@ The resulting releases of both provide a detailed list of changes which must be 
 This complexity is hidden from plugin releases, which need only reference the release version:
 
 > Release 0.1.8
-> * Update wpdtrt-plugin-boilerplate to 1.4.39
-> * Sync with generator-wpdtrt-plugin-boilerplate 0.7.27
+> * Update wpdtrt-plugin-boilerplate to 1.4.38
+> * Sync with generator-wpdtrt-plugin-boilerplate 0.7.25
 
 Note: While Travis CI can verify some aspects of compatibility between the plugin and boilerplate, it is most efficient to run these tests in the local development environment first. This reduces commit noise and provides a clearer upgrade path for existing generated plugins.
 
