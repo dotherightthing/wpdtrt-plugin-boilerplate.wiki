@@ -47,6 +47,12 @@ Therefore, when updating the boilerplate, it will usually be necessary to update
 
 The resulting releases of both provide a detailed list of changes which must be made to each existing generated plugin, before it can access the new features added to the current version of the boilerplate.
 
+This also enables succinct release notes:
+
+> Release 0.1.8
+> * Update wpdtrt-plugin-boilerplate to 1.4.39
+> * Sync with generator-wpdtrt-plugin-boilerplate 0.7.27
+
 Note: While Travis CI can verify some aspects of compatibility between the plugin and boilerplate, it is most efficient to run these tests in the local development environment first. This reduces commit noise and provides a clearer upgrade path for existing generated plugins.
 
 1. In the generated plugin, replace the boilerplate installed by Composer with a symlink to the local copy:
