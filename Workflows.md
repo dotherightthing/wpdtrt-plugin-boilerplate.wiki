@@ -47,7 +47,21 @@ Therefore, when updating the boilerplate, it will usually be necessary to update
 
 The resulting releases of both provide a detailed list of changes which must be made to each existing generated plugin, before it can access the new features added to the current version of the boilerplate.
 
-This also enables succinct release notes:
+> Release 0.7.25
+> * Load PHPUnit config from boilerplate (0.7.22)
+> * Use WPUnit install script from boilerplate (0.7.22)
+> * Refactor JS to generate meaningful JSDoc output (0.7.22)
+> * Include repository sources in child plugin (0.7.22)
+> * Simplify inclusion of boilerplate dev dependencies (0.7.22)
+> * Install WordPress plugin dependencies using WordPress Packagist (0.7.22)
+> * Don't suggest other packages during composer install/update (0.7.22)
+> * Fix Slack notification (0.7.22)
+> * ES6 & JSDoc fixes (0.7.22)
+> * Specify at least current version of boilerplate dependency (0.7.23)
+> * Increase verbosity of composer install messages (0.7.25)
+> * Expose GH_TOKEN to Composer via both Travis and Yeoman (0.7.25)
+
+This complexity is hidden from plugin releases, which need only reference the release version:
 
 > Release 0.1.8
 > * Update wpdtrt-plugin-boilerplate to 1.4.39
