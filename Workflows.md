@@ -43,7 +43,7 @@ The boilerplate contains functionality which is accessed by generating and confi
 
 Although each plugin has its own focus, every plugin must use the same structure and conventions in order to be compatible with each version of the boilerplate.
 
-Therefore, when updating the boilerplate, it will usually be necessary to update the Yeoman plugin generator as well.
+Therefore, when updating the boilerplate, it will usually be necessary to update [the Yeoman plugin generator](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate) as well.
 
 The resulting releases of both provide a detailed list of changes which must be made to each existing generated plugin, before it can access the new features added to the current version of the boilerplate.
 
