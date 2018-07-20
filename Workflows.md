@@ -4,9 +4,8 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems. Common wor
 
 ### Status
 
-* Stable @ 1.4.26
-* Needs further documentation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
-* Builds are long running and require optimisation, see [#60](https://github.com/dotherightthing/generator-wp-plugin-boilerplate/issues/60)
+* Stable @ 1.5.0
+* Needs further documentation, re running `yarn run install_deps` before `yarn run test`
 
 ***
 
