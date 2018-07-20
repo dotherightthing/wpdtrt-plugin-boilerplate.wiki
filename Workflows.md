@@ -39,20 +39,30 @@ $ yarn run build
 
 ### Add new features to DTRT WordPress Plugin Boilerplate
 
-1. Commit code and push to `wpdtrt-plugin-boilerplate`
-2. To test integration in a child plugin:
-3. Locate `composer.json`:
+The boilerplate contains functionality which is accessed by generating and configuring a plugin.
+
+Although each plugin has its own focus, every plugin must use the same structure and conventions in order to be compatible with each version of the boilerplate.
+
+Therefore, when updating the boilerplate, it will usually be necessary to update the Yeoman plugin generator as well.
+
+The resulting releases of both provide a detailed list of changes which must be made to each existing generated plugin, before it can access the new features added to the current version of the boilerplate.
+
+Note: While Travis CI can verify some aspects of compatibility between the plugin and boilerplate, it is most efficient to run these tests in the local development environment first. This reduces commit noise and provides a clearer upgrade path for existing generated plugins.
+
+1. In the generated plugin, replace the composer installed boilerplate, and symlink to the local copy:
 ```
-"dotherightthing/wpdtrt-plugin-boilerplate": "^1.0.0",
+cd `vendor/dotherightthing`
+rm -r wpdtrt-plugin-boilerplate
+ln -s /Volumes/DanBackup/Websites/wpdtrt-plugin-boilerplate
 ```
-4. Change to:
+2. Edit `wpdtrt-plugin-boilerplate` on local dev, commit as appropriate
+3. Test boilerplate by running the NPM scripts from the boilerplate's package.json
+4. Test plugin code compatibility by running the NPM scripts from the plugin's package.json
+5. When all tests pass, push to Github
+6. When Travis tests pass, update version on local dev, push to Github again
 ```
-"dotherightthing/wpdtrt-plugin-boilerplate": "dev-master",
-```
-5. Download the update: 
-```
-composer update dotherightthing/wpdtrt-plugin-boilerplate
-```
+
+Note that it's not possible to simply edit composer.json to target `dev-master` (the latest commit) as generated plugins target specific versions of the boilerplate for clarity.
 
 ### Bump version
 
