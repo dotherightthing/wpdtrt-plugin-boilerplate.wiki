@@ -79,7 +79,6 @@ ln -s /Volumes/DanBackup/Websites/wpdtrt-plugin-boilerplate
 4. Test plugin code compatibility by running the NPM scripts from the plugin's `package.json`
 5. When all tests pass, push to Github
 6. When all Travis tests pass, bump the version on local dev, then push to Github again
-```
 
 Note: it's not possible to simply edit composer.json to target `dev-master` (the latest commit) as generated plugins target specific versions of the boilerplate for clarity. An update to `dev-master` will fail if the plugin has dependencies of other generated plugins (for unit testing purposes).
 
