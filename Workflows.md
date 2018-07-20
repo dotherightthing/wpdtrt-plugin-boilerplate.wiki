@@ -51,7 +51,7 @@ Note: While Travis CI can verify some aspects of compatibility between the plugi
 
 1. In the generated plugin, replace the composer installed boilerplate, and symlink to the local copy:
 ```
-cd `vendor/dotherightthing`
+cd vendor/dotherightthing
 rm -r wpdtrt-plugin-boilerplate
 ln -s /Volumes/DanBackup/Websites/wpdtrt-plugin-boilerplate
 ```
