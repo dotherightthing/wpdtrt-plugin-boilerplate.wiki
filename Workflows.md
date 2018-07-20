@@ -55,14 +55,14 @@ cd vendor/dotherightthing
 rm -r wpdtrt-plugin-boilerplate
 ln -s /Volumes/DanBackup/Websites/wpdtrt-plugin-boilerplate
 ```
-2. Edit `wpdtrt-plugin-boilerplate` on local dev, commit as appropriate
-3. Test boilerplate by running the NPM scripts from the boilerplate's package.json
-4. Test plugin code compatibility by running the NPM scripts from the plugin's package.json
+2. Edit the boilerplate on local dev, commit as appropriate
+3. Test the boilerplate by running the NPM scripts from the boilerplate's `package.json`
+4. Test plugin code compatibility by running the NPM scripts from the plugin's `package.json`
 5. When all tests pass, push to Github
-6. When Travis tests pass, update version on local dev, push to Github again
+6. When all Travis tests pass, bump the version on local dev, then push to Github again
 ```
 
-Note that it's not possible to simply edit composer.json to target `dev-master` (the latest commit) as generated plugins target specific versions of the boilerplate for clarity.
+Note that it's not possible to simply edit composer.json to target `dev-master` (the latest commit) as generated plugins target specific versions of the boilerplate for clarity. An update to `dev-master` will fail if the plugin has dependencies of other generated plugins (for unit testing purposes).
 
 ### Bump version
 
