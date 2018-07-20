@@ -49,7 +49,7 @@ The resulting releases of both provide a detailed list of changes which must be 
 
 Note: While Travis CI can verify some aspects of compatibility between the plugin and boilerplate, it is most efficient to run these tests in the local development environment first. This reduces commit noise and provides a clearer upgrade path for existing generated plugins.
 
-1. In the generated plugin, replace the composer installed boilerplate, and symlink to the local copy:
+1. In the generated plugin, replace the boilerplate installed by Composer with a symlink to the local copy:
 ```
 cd vendor/dotherightthing
 rm -r wpdtrt-plugin-boilerplate
