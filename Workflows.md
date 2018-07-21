@@ -99,25 +99,44 @@ $ yarn run test
 
 ### Releasing updates
 
-#### Generated plugin
+#### Boilerplate
 
-1. Commit changes
-2. Update the canonical boilerplate and plugin dependency versions in `package.json`
-3. Download the latest packages and update the autoload file:
-```
-composer update
-```
-4. Update version strings:
+1. Test changes, on local dev
+2. Commit tested changes
+3. Update version strings:
 ```
 yarn run version
 ```
-5. Update `readme.txt`:
+4. Update `readme.txt`:
+```
+* Fixed issue foo with bar (#123)
+* Added unicorns (#456)
+```
+5. Commit with similar message
+6. Push.
+7. If tests pass, and log is clear, tag and push again.
+8. Update Github Release notes
+
+#### Generated plugin
+
+1. Test changes, on local dev
+2. Commit tested changes
+3. Update the canonical boilerplate and plugin dependency versions in `package.json`
+4. Download the latest packages and update the autoload file:
+```
+composer update
+```
+5. Update version strings:
+```
+yarn run version
+```
+6. Update `readme.txt`:
 ```
 * Update wpdtrt-plugin-boilerplate to n.n.n
 * Sync with generator-wpdtrt-plugin-boilerplate n.n.n 
 * Other plugin-specific changes..
 ```
-6. Commit with similar message
-7. Push.
-8. If tests pass, and log is clear, tag and push again.
-9. Update Github Release
+7. Commit with similar message
+8. Push.
+9. If tests pass, and log is clear, tag and push again.
+10. Update Github Release notes
