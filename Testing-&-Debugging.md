@@ -4,8 +4,7 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 
 ### Status
 
-* Stable @ 1.4.26
-* Add information on Linting
+* Stable @ 1.5.0
 
 ***
 
