@@ -97,27 +97,20 @@ $ yarn run install_deps
 $ yarn run test
 ```
 
-### Bump version
-
-__Requires: DTRT WordPress Plugin Boilerplate 1.4.5+__
-
-The root `package.json` is the canonical source for the current `version` of DTRT WordPress Plugin Boilerplate and its child plugins.
-
-1. manually update `version` field in the root copy of `package.json`
-2. automatically perform text replacements to reflect the new version:
-
-```
-$ yarn run version
-```
-
 ### Releasing updates
 
 #### Generated plugin
 
 1. Commit changes
-2. Update boilerplate and plugin dependency versions in `package.json`
-3. `composer update`
-4. `yarn run version`
+2. Update the canonical boilerplate and plugin dependency versions in `package.json`
+3. Download the latest packages and update the autoload file:
+```
+composer update
+```
+4. Update version strings (boilerplate `1.4.5+`):
+```
+yarn run version
+```
 5. Update `readme.txt`:
 ```
 * Update wpdtrt-plugin-boilerplate to n.n.n
