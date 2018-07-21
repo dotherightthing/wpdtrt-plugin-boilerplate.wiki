@@ -26,6 +26,18 @@ DTRT WordPress Plugin Boilerplate supports code linting, both during development
 
 #### Run lints while coding in Sublime Text:
 
+##### Local `.sublime-project` settings
+
+```
+{
+    "SublimeLinter.linters.phpcs.disable": false,
+    "SublimeLinter.linters.phpcs.standard": "${folder}/phpcs.xml",
+    "SublimeLinter.linters.phpcs.args": ["-s", "--warning-severity=0"]
+}
+```
+
+##### Global project settings
+
 Sublime Text > Preferences > Package Settings > SublimeLinter > Settings
 
 ```
