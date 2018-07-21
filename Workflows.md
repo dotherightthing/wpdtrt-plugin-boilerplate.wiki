@@ -6,6 +6,15 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 
 * Stable @ 1.5.0
 
+### On this page
+
+1. [System requirements](#system-requirements)
+2. [Set up a new plugin](#set-up-a-new-plugin)
+3. [Run build task](#run-build-task)
+4. [Add new features to the boilerplate](#add-new-features-to-the-boilerplate)
+5. [Test changes](#test-changes)
+6. [Release an update](#release-an-update)
+
 ***
 
 ## Usage
@@ -36,7 +45,7 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 $ yarn run build
 ```
 
-### Add new features to DTRT WordPress Plugin Boilerplate
+### Add new features to the boilerplate
 
 The boilerplate contains functionality which is accessed by generating and configuring a plugin.
 
@@ -97,7 +106,7 @@ $ yarn run install_deps
 $ yarn run test
 ```
 
-### Releasing updates
+### Release an update
 
 #### Boilerplate
 
