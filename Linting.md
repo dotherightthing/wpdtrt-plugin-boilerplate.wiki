@@ -37,7 +37,7 @@ Source: [Listing phpcs rules and excluding commenting sniff](https://michalzuber
 
 This is useful during development.
 
-In `./phpcs.xml`:
+In the plugin's `./phpcs.xml`, which is used by Sublime Text:
 
 ```
 <?xml version="1.0"?>
@@ -54,24 +54,24 @@ In `./phpcs.xml`:
 </ruleset>
 ```
 
-And in the boilerplate's `Gulpfile.js` (see <https://github.com/JustBlackBird/gulp-phpcs/issues/39>):
+And in the boilerplate's `Gulpfile.js`, which is used by Gulp (via Yarn & Travis):
 
 ```
-        .pipe(phpcs({
-            bin: "vendor/bin/phpcs",
-            // standard must be included and cannot reference phpcs.xml, which is ignored
-            standard: "WordPress", // -Core + -Docs + -Extra + -VIP
-            warningSeverity: 0, // minimum severity required to display an error or warning.
-            showSniffCode: true,
-            // phpcs.xml exclusions are duplicated below:
-            exclude: [
-                "WordPress.Files.FileName",
-                "WordPress.Functions.DontExtract",
-                "WordPress.CSRF.NonceVerification",
-                "WordPress.XSS.EscapeOutput",
-                "WordPress.VIP.ValidatedSanitizedInput"
-            ]
-        }))
+.pipe(phpcs({
+    bin: "vendor/bin/phpcs",
+    // standard must be included and cannot reference phpcs.xml, which is ignored
+    standard: "WordPress", // -Core + -Docs + -Extra + -VIP
+    warningSeverity: 0, // minimum severity required to display an error or warning.
+    showSniffCode: true,
+    // phpcs.xml exclusions are duplicated below:
+    exclude: [
+        "WordPress.Files.FileName",
+        "WordPress.Functions.DontExtract",
+        "WordPress.CSRF.NonceVerification",
+        "WordPress.XSS.EscapeOutput",
+        "WordPress.VIP.ValidatedSanitizedInput"
+    ]
+}))
 ```
 
 ### Sublime Text integration
