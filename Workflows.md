@@ -60,7 +60,7 @@ The resulting releases of both provide a detailed list of changes which must be 
 > * Increase verbosity of composer install messages (0.7.25)
 > * Expose GH_TOKEN to Composer via both Travis and Yeoman (0.7.25)
 
-This complexity is hidden from plugin releases, which need only reference the release version:
+This complexity is hidden from plugin releases, which need only reference the release versions:
 
 > Release 0.1.8
 > * Update wpdtrt-plugin-boilerplate to 1.4.38
