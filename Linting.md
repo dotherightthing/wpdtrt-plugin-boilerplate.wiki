@@ -48,6 +48,14 @@ Sublime Text > Preferences > Package Settings > SublimeLinter > Settings
 }
 ```
 
+#### See all sniffs run by PHPCS
+
+```
+$ vendor/bin/phpcs --standard=phpcs.xml -e
+```
+
+Source: [Listing phpcs rules and excluding commenting sniff](https://michalzuber.wordpress.com/2017/08/27/listing-phpcs-rules-and-excluding-commenting-sniff/)
+
 ### Automated running of lints
 
 ```
