@@ -9,8 +9,8 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 ### On this page
 
 1. [System requirements](#system-requirements)
-2. [Set up a new plugin](#set-up-a-new-plugin)
-3. [Run build task](#run-build-task)
+2. [Create a new plugin](#create-a-new-plugin)
+3. [Prepare boilerplate or plugin for development](#prepare-boilerplate-or-plugin-for-development)
 4. [Add new features to the boilerplate](#add-new-features-to-the-boilerplate)
 5. [Test changes](#test-changes)
 6. [Release an update](#release-an-update)
