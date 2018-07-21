@@ -5,7 +5,6 @@ DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems. Common wor
 ### Status
 
 * Stable @ 1.5.0
-* Needs further documentation, re running `yarn run install_deps` before `yarn run test`
 
 ***
 
@@ -81,6 +80,21 @@ ln -s /Volumes/DanBackup/Websites/wpdtrt-plugin-boilerplate
 6. When all Travis tests pass, bump the version on local dev, then push to Github again
 
 Note: it's not possible to simply edit composer.json to target `dev-master` (the latest commit) as generated plugins target specific versions of the boilerplate for clarity. An update to `dev-master` will fail if the plugin has dependencies of other generated plugins (for unit testing purposes).
+
+### Test changes
+
+Lint code and run unit tests:
+
+```
+$ yarn run test
+```
+
+If this fails, the test environment may be missing or out of date, so reinstall it first:
+
+```
+$ yarn run install_deps
+$ yarn run test
+```
 
 ### Bump version
 
