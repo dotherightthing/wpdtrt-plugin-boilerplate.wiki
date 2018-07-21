@@ -110,21 +110,21 @@ The root `package.json` is the canonical source for the current `version` of DTR
 $ yarn run version
 ```
 
-### Release an update to a generated plugin
+### Releasing updates
+
+#### Generated plugin
 
 1. Commit changes
-2. Update version in `package.json`
-3. `composer update dotherightthing/wpdtrt-plugin-boilerplate`
-4. `composer update dotherightthing/wpdtrt-DEPENDENCY-NAME`
-5. Update TGMPA required versions to match those of `wpdtrt-DEPENDENCY-NAME`s
-6. `yarn run version`
-7. Update `readme.txt`:
+2. Update boilerplate and plugin dependency versions in `package.json`
+3. `composer update`
+4. `yarn run version`
+5. Update `readme.txt`:
 ```
 * Update wpdtrt-plugin-boilerplate to n.n.n
 * Sync with generator-wpdtrt-plugin-boilerplate n.n.n 
-* Other changes..
+* Other plugin-specific changes..
 ```
-8. Commit with message referencing release issue
-9. Push.
-10. If tests pass, and log is clear, tag and push again.
-11. Update Github Release
+6. Commit with similar message
+7. Push.
+8. If tests pass, and log is clear, tag and push again.
+9. Update Github Release
