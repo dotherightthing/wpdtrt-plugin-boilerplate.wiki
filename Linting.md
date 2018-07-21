@@ -22,6 +22,12 @@ DTRT WordPress Plugin Boilerplate supports code linting, both during development
 #### See all sniffs run by PHPCS
 
 ```
+$ vendor/bin/phpcs --standard=WordPress -e
+```
+
+or, if using `phpcs.xml` (see below):
+
+```
 $ vendor/bin/phpcs --standard=phpcs.xml -e
 ```
 
