@@ -80,7 +80,7 @@ ln -s /Volumes/DanBackup/Websites/wpdtrt-plugin-boilerplate
 5. When all tests pass, push to Github
 6. When all Travis tests pass, bump the version on local dev, then push to Github again
 
-Note: it's not possible to simply edit composer.json to target `dev-master` (the latest commit) as generated plugins target specific versions of the boilerplate for clarity. An update to `dev-master` will fail if the plugin has dependencies of other generated plugins (for unit testing purposes).
+Note: The above process is recommended as an alternative to updating `composer.json` to target `dev-master`. Generated plugins target specific versions of the boilerplate for clarity, and may require other generated plugins for unit testing. Therefore it would be difficult to change all dependencies to use the `dev-master` version, and attempting to `composer update` to this version would likely fail.
 
 ### Test changes
 
