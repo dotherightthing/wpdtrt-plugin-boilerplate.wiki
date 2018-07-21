@@ -66,7 +66,7 @@ This complexity is hidden from plugin releases, which need only reference the re
 > * Update wpdtrt-plugin-boilerplate to 1.4.38
 > * Sync with generator-wpdtrt-plugin-boilerplate 0.7.25
 
-Note: While Travis CI can verify some aspects of compatibility between the plugin and boilerplate, it is most efficient to run these tests in the local development environment first. This reduces commit noise and provides a clearer upgrade path for existing generated plugins.
+Note: While Travis CI can also verify compatibility between the plugin and boilerplate, it is most efficient to run these tests in the local development environment first. This reduces commit noise and provides a clearer upgrade path for existing generated plugins.
 
 1. In the generated plugin, replace the boilerplate installed by Composer with a symlink to the local copy:
 ```
