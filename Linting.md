@@ -40,7 +40,8 @@ Sublime Text > Preferences > Package Settings > SublimeLinter > Settings
 			"disable": false,
 			"standard": "${folder}/phpcs.xml",
 			"args": [
-				"-s"
+				"-s",
+                                "--warning-severity=0"
 			]
 		}
 	}
