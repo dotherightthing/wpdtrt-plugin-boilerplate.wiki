@@ -46,3 +46,11 @@ Sublime Text > Preferences > Package Settings > SublimeLinter > Settings
 	}
 }
 ```
+
+### Automated running of lints
+
+```
+yarn run lint
+```
+
+This is also run during the Travis CI build.
