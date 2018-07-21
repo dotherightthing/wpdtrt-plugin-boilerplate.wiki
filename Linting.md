@@ -56,6 +56,34 @@ $ vendor/bin/phpcs --standard=phpcs.xml -e
 
 Source: [Listing phpcs rules and excluding commenting sniff](https://michalzuber.wordpress.com/2017/08/27/listing-phpcs-rules-and-excluding-commenting-sniff/)
 
+#### Disable specific sniffs
+
+This is useful during development.
+
+In `./phpcs.xml`:
+
+```
+<?xml version="1.0"?>
+<ruleset name="DTRT">
+    <description>WordPress and Squizz standards with DTRT dev exclusions</description>
+    <!--   -->
+    <rule ref="Squiz">
+        <severity>0</severity>
+        <exclude name="Generic.Strings.UnnecessaryStringConcat"/>
+        <exclude name="Generic.WhiteSpace.DisallowTabIndent.TabsUsed"/>
+        <exclude name="Generic.Arrays.DisallowLongArraySyntax.Found"/>
+        <exclude name="PEAR"/>
+    </rule>
+    <rule ref="WordPress">
+        <severity>0</severity>
+        <exclude name="WordPress.Files.FileName"/>
+        <exclude name="WordPress.CSRF.NonceVerification"/>
+        <exclude name="WordPress.XSS.EscapeOutput"/>
+        <exclude name="WordPress.VIP.ValidatedSanitizedInput"/>
+    </rule>
+</ruleset>
+```
+
 ### Automated running of lints
 
 ```
