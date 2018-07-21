@@ -1,6 +1,6 @@
 ## Summary
 
-DTRT WordPress Plugin Boilerplate uses Gulp and Travis build systems. Common workflows are outlined below.
+The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build systems. Common workflows are outlined below.
 
 ### Status
 
