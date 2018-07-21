@@ -111,12 +111,6 @@ $debug->log( $STRING_OR_ARRAY );
 
 Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
 
-### Linting
-
-* CSS (SassLint, see `.sass-lint.yml`)
-* JavaScript (ESLint, see `.eslintrc`)
-* PHP (CodeSniffer, see `gulpfile.js)
-
 ### Documentation
 
 * JavaScript (JSDoc, see `jsdoc.json`)
