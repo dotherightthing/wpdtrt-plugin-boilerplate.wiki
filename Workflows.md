@@ -29,7 +29,8 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 2. Install PHP and front-end dependencies which don't have `composer.json` files (Yarn)
 3. Lint SCSS, PHP and JavaScript code
 4. Generate PHP and JavaScript documentation
-5. Convert SCSS into CSS
+5. Compile SCSS into CSS
+6. Transpile ES6 JS into ES5
 
 ```
 $ yarn run build
