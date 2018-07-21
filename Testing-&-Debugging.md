@@ -114,4 +114,11 @@ Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
 
 ### Linting
 
-TODO (PHPDoc, Gulp, JSLint, PHPCS etc)
+* CSS (SassLint, see `.sass-lint.yml`)
+* JavaScript (ESLint, see `.eslintrc`)
+* PHP (CodeSniffer, see `gulpfile.js)
+
+### Documentation
+
+* JavaScript (JSDoc, see `jsdoc.json`)
+* PHP (PHP Documentor, see `phpdoc.dist.xml`)
