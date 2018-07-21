@@ -90,7 +90,7 @@ Lint code and run unit tests:
 $ yarn run test
 ```
 
-If this fails, the test environment may be missing or out of date, so reinstall it first:
+If this fails, the test environment may be missing or out of date. Reinstall it first:
 
 ```
 $ yarn run install_deps
@@ -107,7 +107,7 @@ $ yarn run test
 ```
 composer update
 ```
-4. Update version strings (boilerplate `1.4.5+`):
+4. Update version strings:
 ```
 yarn run version
 ```
