@@ -20,7 +20,7 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 
 ### Set up a new plugin
 
-1. [Install and run the DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation).
+1. [Install and run the DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wp-plugin-boilerplate#installation) (Yeoman).
 2. Run build task
 
 ### Run build task
