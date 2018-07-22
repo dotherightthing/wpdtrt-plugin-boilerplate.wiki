@@ -10,6 +10,8 @@ Tips to improve plugin security.
 
 ## Usage
 
+### index.php
+
 In addition to following the WordPress code standards, a common WordPress approach to directory security is:
 
 ```
