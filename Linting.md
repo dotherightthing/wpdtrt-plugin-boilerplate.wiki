@@ -88,9 +88,22 @@ And in the boilerplate's `Gulpfile.js`, which is used by Gulp (via Yarn & Travis
 
 ```
 {
-    "SublimeLinter.linters.phpcs.disable": false,
-    "SublimeLinter.linters.phpcs.standard": "${folder}/phpcs.xml",
-    "SublimeLinter.linters.phpcs.args": ["-s", "--warning-severity=0"]
+    "folders":
+	[
+		{
+			"path": "."
+		}
+	],
+    "settings":
+    {
+ 		"SublimeLinter.linters.phpcs.args":
+		[
+			"-s",
+			"--warning-severity=0"
+		],
+		"SublimeLinter.linters.phpcs.disable": false,
+		"SublimeLinter.linters.phpcs.standard": "${folder}/phpcs.xml"
+    }
 }
 ```
 
