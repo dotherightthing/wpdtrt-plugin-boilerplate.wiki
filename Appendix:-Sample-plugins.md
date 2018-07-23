@@ -35,3 +35,11 @@ The following plugins use [DTRT WordPress Plugin Boilerplate](https://github.com
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-forms.svg)
 1. [DTRT Map](https://github.com/dotherightthing/wpdtrt-map)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-map.svg)
+1. [DTRT Responsive Nav](https://github.com/dotherightthing/wpdtrt-responsive-nav)<br>
+![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-responsive-nav.svg)
+
+### Ancient, to port to boilerplate
+
+1. DTRT AGM
+1. DTRT Count Posts
+1. DTRT SoundCloud
