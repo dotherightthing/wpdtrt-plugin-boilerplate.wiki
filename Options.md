@@ -19,7 +19,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 `$options['plugin_options']`
 
 * What: Global options available anywhere in the Plugin
-* Format: An array of options, each describing a form input for data display and collection
+* Format: An array of options, each describing a form input for data collection and display
 * Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/wpdtrt-plugin-boilerplate.php)
 * Updates: Updated via user input on plugin options page
 * See: [Options: Add a global option](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Options:-Add-a-global-option)
@@ -39,7 +39,7 @@ Various options are stored in a single, multidimensional `$options` array, which
 `$options['instance_options']`
 
 * What: Widget & Shortcode options
-* Format: An array of options, each describing a form input for data display and collection
+* Format: An array of options, each describing a form input for data collection and display
 * Defaults: Set in [wpdrt-pluginname.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/blob/master/wpdtrt-plugin-boilerplate.php)
 * Updates: Updated via user input on widget screen, and coded shortcode options
 * See: [Options: Add a shortcode or widget option](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Options:-Add-a-shortcode-or-widget-option)
