@@ -28,6 +28,6 @@ To regenerate the compiled `.css` versions:
 composer install
 yarn install 
 
+// compile and watch for changes
 yarn run watch
-// then save a .scss file
 ```
