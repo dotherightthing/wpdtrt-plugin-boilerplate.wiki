@@ -12,6 +12,8 @@ DTRT WordPress Plugin Boilerplate supports user-configurable plugin dependencies
 
 ## Usage
 
+### Composer
+
 Example from `./composer.json`:
 
 ```
@@ -40,17 +42,19 @@ Example from `./composer.json`:
     },
 ```
 
-### `require-dev`
+#### `require-dev`
 
 Adding the plugin as a Composer dev dependency makes it available in a semi or fully automated unit testing environment.
 
-### `require-wp`
+#### `require-wp`
 
 Adding the plugin as a WordPress dependency registers it with TGMPA ([TGM Plugin Activation](http://tgmpluginactivation.com/)). This enables a notification and install/update flow in WP Admin.
 
 This information is also used to load files for unit testing.
 
 The additional description describes why the dependency is necessary.
+
+### WP Unit
 
 Example from `./tests/bootstrap.php`:
 
