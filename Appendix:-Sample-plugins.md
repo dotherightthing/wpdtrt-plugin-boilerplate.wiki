@@ -10,7 +10,7 @@ DTRT WordPress Plugin Boilerplate was created to power many plugins.
 
 ## Plugins
 
-The following plugins use [DTRT WordPress Plugin Boilerplate](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate), and were generated using the [WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate).
+The following plugins use [DTRT WordPress Plugin Boilerplate](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate), and were generated using [DTRT WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate).
 
 ### Maintained
 
