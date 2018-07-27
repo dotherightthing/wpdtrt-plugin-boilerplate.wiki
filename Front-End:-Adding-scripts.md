@@ -14,7 +14,11 @@ DTRT WordPress Plugin Boilerplate handles loading of plugin JavaScript files.
 ### Default scripts
 
 * `frontend-es5.js` stylesheet is automatically appended to the bottom of public facing pages
+* `backend-es5.js` stylesheet is automatically added to admin pages
 
-This file is editable at `./js/frontend.js`
+These files are editable at:
+
+* `./js/frontend.js` (plugin)
+* `./js/backend.js` (boilerplate)
 
 jQuery may be used, as this is bundled with WordPress.
