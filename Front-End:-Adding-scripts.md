@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate handles loading of plugin JavaScript files.
 
 ### Status
 
-* Stable @ 1.3.2
+* Stable @ 1.5.3
 * Needs further documentation re loading of additional scripts
 
 ***
