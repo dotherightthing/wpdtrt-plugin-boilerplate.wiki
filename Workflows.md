@@ -4,7 +4,7 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 
 ### Status
 
-* Stable @ 1.5.0
+* Stable @ 1.5.6
 
 ### On this page
 
@@ -140,8 +140,8 @@ yarn run version
 ```
 6. Update `readme.txt`:
 ```
-* Update wpdtrt-plugin-boilerplate to n.n.n
-* Sync with generator-wpdtrt-plugin-boilerplate n.n.n 
+* Update wpdtrt-plugin-boilerplate from n.n.n to n.n.n
+* Sync with generator-wpdtrt-plugin-boilerplate (n.n.n to n.n.n)
 * Other plugin-specific changes..
 ```
 7. Commit with similar message
