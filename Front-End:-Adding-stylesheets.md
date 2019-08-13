@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate handles loading of plugin Stylesheet files.
 
 ### Status
 
-* Stable @ 1.5.3
+* Stable @ 1.5.6
 * Needs further documentation re loading of additional stylesheets
 
 ***
