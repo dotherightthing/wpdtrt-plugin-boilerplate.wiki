@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate supports user-configurable plugin dependencies
 
 ### Status
 
-* Stable @ 1.5.2
+* Stable @ 1.5.6
 * Needs further documentation and testing re adding 3rd party styles and scripts.
 * PHPUnit has a conflict when loading plugins with autoloaders (as MU plugins)
 
@@ -40,6 +40,12 @@ Example from `./composer.json`:
             }
         ]
     },
+    "repositories":[
+        {
+            "type": "composer",
+            "url": "https://wpackagist.org"
+        }
+    ],
 ```
 
 #### `require-dev`
@@ -53,6 +59,10 @@ Adding the plugin as a WordPress dependency registers it with TGMPA ([TGM Plugin
 This information is also used to load files for unit testing.
 
 The additional description describes why the dependency is necessary.
+
+#### `repositories`
+
+This tells Composer to look for a package in a location other than [Packagist](https://packagist.org/).
 
 ### WP Unit
 
