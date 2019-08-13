@@ -42,6 +42,10 @@ Example from `./composer.json`:
     },
     "repositories":[
         {
+            "type": "vcs",
+            "url": "https://github.com/dotherightthing/wpdtrt-contentsections"
+        },
+        {
             "type": "composer",
             "url": "https://wpackagist.org"
         }
@@ -62,7 +66,7 @@ The additional description describes why the dependency is necessary.
 
 #### `repositories`
 
-This tells Composer to look for a package in a location other than [Packagist](https://packagist.org/).
+This tells Composer to look for package in locations other than [Packagist](https://packagist.org/).
 
 ### WP Unit
 
