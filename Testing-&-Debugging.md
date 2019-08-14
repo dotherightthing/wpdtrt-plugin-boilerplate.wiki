@@ -153,12 +153,18 @@ Note: Live website URLs are preferable (see [#92](https://github.com/dotherightt
     "TENON_API_KEY": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
   },
   ```
+
 ##### Usage
 
 ```
 yarn cypress:open
 ```
 ***
+
+##### Code samples
+
+* https://github.com/dotherightthing/automated-testing-cypress
+* https://docs.cypress.io/
 
 ### Documentation
 
