@@ -132,7 +132,7 @@ Configuration is handled by the [DTRT WordPress Plugin Boilerplate Generator](ht
   "baseUrl": "https://dontbelievethehype.co.nz",
   ```
 
-Note: Live website URLs are preferable (see [#53](https://github.com/dotherightthing/wpdtrt-gallery/issues/53)).
+Note: Live website URLs are preferable (see [#92](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/issues/92)).
 
 ###### Tenon
 
