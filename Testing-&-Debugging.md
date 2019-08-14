@@ -16,15 +16,19 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 
 The [demo shortcode](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Settings-page:-Add-a-demo-shortcode) can also be useful in checking that different shortcode arguments and combinations generate the correct output.
 
+***
+
 #### B) Manual testing
 
 Testing the plugin in a dedicated WordPress install prevents other plugins from contributing their own bugs.
 
-#### C) Unit tests
+***
+
+#### C) WordPress Unit tests
 
 Unit tests may be authored in `./tests/test-pluginname.php`.
 
-##### Authoring unit tests
+##### Authoring WordPress Unit tests
 
 Useful links:
 
@@ -36,7 +40,7 @@ Useful links:
 * https://stackoverflow.com/questions/35442512/how-to-use-wp-unittestcase-go-to-to-simulate-current-pageclass-wp-unittest-factory-for-term.php
 * https://codesymphony.co/writing-wordpress-plugin-unit-tests/#object-factories
 
-##### Automated testing (local)
+##### Automated WordPress testing (local)
 
 WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
 
@@ -67,13 +71,13 @@ yarn run test
 
 *If you are having problems installing the WordPress Test Suite, please read [PHP Unit Testing, revisited](http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/) for setup gotchas and solutions.*
 
-##### Automated testing (CI server)
+##### Automated WordPress testing (CI server)
 
-When code is pushed to the GitHub repository, any unit tests are automatically run by the Travis CI (Continious Integration) server.
+When code is pushed to the GitHub repository, any WordPress unit tests are automatically run by the Travis CI (Continious Integration) server.
 
 If any of these tests fail, the `build|passing` badge on the GitHub project page will change to read `build|failing`. Click the badge to view the Travis build log to better understand which test has failed.
 
-### Debugging
+### WordPress Debugging
 
 #### A) Debug helper
 
@@ -110,6 +114,42 @@ $debug->log( $STRING_OR_ARRAY );
 ##### Viewing debug messages
 
 Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
+
+***
+
+#### D) Cypress.io Front End Unit tests
+
+Note: Requires DTRT WordPress Plugin Boilerplate 1.5.7+
+
+##### Configuration
+
+Configuration is handled by the [DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate), but you may also edit this as follows:
+
+###### Base URL
+
+* Edit cypress.json
+  ```
+  "baseUrl": "https://dontbelievethehype.co.nz",
+  ```
+
+Note: Live website URLs are preferable (see [#53](https://github.com/dotherightthing/wpdtrt-gallery/issues/53)).
+
+###### Tenon
+
+* Get a new API key: <https://tenon.io/register.php>
+* Get an existing API key: <https://tenon.io/apikey.php>
+* Edit cypress.json
+  ```
+  "env": {
+    "TENON_API_KEY": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+  },
+  ```
+##### Usage
+
+```
+yarn cypress:open
+```
+***
 
 ### Documentation
 
