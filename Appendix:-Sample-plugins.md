@@ -12,7 +12,7 @@ DTRT WordPress Plugin Boilerplate was created to power many plugins.
 
 The following plugins use [DTRT WordPress Plugin Boilerplate](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate), and were generated using [DTRT WordPress Plugin Boilerplate Generator]( https://github.com/dotherightthing/generator-wp-plugin-boilerplate).
 
-Most of these are used by [Don't Believe The Hype](https://dontbelievethehype.co.nz), a WordPress site which uses the [DTRT Don't Believe The Hype](https://bitbucket.org/dotherightthing/wpdtrt-dbth) theme (private Bitbucket repository) and the [DTRT WordPress Parent Theme](https://github.com/dotherightthing/wpdtrt).
+Most of these are used by [Don't Believe The Hype](https://dontbelievethehype.co.nz), a WordPress site which uses the [DTRT WP Don't Believe The Hype](https://bitbucket.org/dotherightthing/wpdtrt-dbth) theme (private Bitbucket repository) and the [DTRT WordPress Parent Theme](https://github.com/dotherightthing/wpdtrt).
 
 ### Maintained
 
