@@ -81,10 +81,10 @@ If any of these tests fail, the `build|passing` badge on the GitHub project page
 
 ##### Tenon Accessibility testing via WordPress
 
-TODO: Code is in various repos. It needs to be merged and documented here.
+TODO: Code needs to be merged into boilerplate and documented here.
 
 * [DTRT WordPress Plugin Boilerplate - Add Tenon WCAG linting (#121)](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/121)
-* [DTRT Gallery - Shortcode test](https://github.com/dotherightthing/wpdtrt-gallery/blob/master/tests/test-wpdtrt-gallery.php)
+* [DTRT Gallery 1.7.15 - Shortcode test](https://github.com/dotherightthing/wpdtrt-gallery/blob/master/tests/test-wpdtrt-gallery.php)
 
 ### WordPress Debugging
 
