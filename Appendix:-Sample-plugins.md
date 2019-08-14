@@ -22,6 +22,8 @@ The following plugins use [DTRT WordPress Plugin Boilerplate](https://github.com
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-exif.svg)
 1. [DTRT Gallery](https://github.com/dotherightthing/wpdtrt-gallery)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-gallery.svg)
+1. [DTRT Map](https://github.com/dotherightthing/wpdtrt-map)<br>
+![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-map.svg)
 1. [DTRT Tour Dates](https://github.com/dotherightthing/wpdtrt-tourdates)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-tourdates.svg)
 1. [DTRT Weather](https://github.com/dotherightthing/wpdtrt-weather)<br>
@@ -33,8 +35,6 @@ The following plugins use [DTRT WordPress Plugin Boilerplate](https://github.com
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-blocks.svg)
 1. [DTRT Forms](https://github.com/dotherightthing/wpdtrt-forms)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-forms.svg)
-1. [DTRT Map](https://github.com/dotherightthing/wpdtrt-map)<br>
-![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-map.svg)
 1. [DTRT Responsive Nav](https://github.com/dotherightthing/wpdtrt-responsive-nav)<br>
 ![Release version](https://img.shields.io/github/release/dotherightthing/wpdtrt-responsive-nav.svg)
 
