@@ -5,6 +5,7 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 ### Status
 
 * Stable @ 1.5.0
+* Needs further documentation and testing re Tenon Accessibility testing via WordPress
 
 ***
 
@@ -76,6 +77,14 @@ yarn run test
 When code is pushed to the GitHub repository, any WordPress unit tests are automatically run by the Travis CI (Continious Integration) server.
 
 If any of these tests fail, the `build|passing` badge on the GitHub project page will change to read `build|failing`. Click the badge to view the Travis build log to better understand which test has failed.
+
+
+##### Tenon Accessibility testing via WordPress
+
+TODO: Code is in various repos. It needs to be merged and documented here.
+
+* [DTRT WordPress Plugin Boilerplate - Add Tenon WCAG linting (#121)](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/121)
+* [DTRT Gallery - Shortcode test](https://github.com/dotherightthing/wpdtrt-gallery/blob/master/tests/test-wpdtrt-gallery.php)
 
 ### WordPress Debugging
 
