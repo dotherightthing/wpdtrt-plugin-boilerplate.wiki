@@ -14,8 +14,7 @@ DTRT WordPress Plugin Boilerplate supports code linting, both during development
 
 * SCSS (SassLint, see `.sass-lint.yml`)
 * JavaScript (ESLint, see `.eslintrc`)
-* PHP (CodeSniffer, see `gulpfile.js`)
-
+* PHP (CodeSniffer, see `gulpfile.js` and `phpcs.xml`)
 
 ### PHP CodeSniffer (PHPCS)
 
