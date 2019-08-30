@@ -115,7 +115,7 @@ $ yarn run test
    ```
    yarn version
    ```
-1. This automatically runs the function of the same name in `gulp-wpdtrt-plugin-bump`
+1. This automatically runs the script of the same name, to trigger [DTRT WordPress Plugin Bump](https://github.com/dotherightthing/gulp-wpdtrt-plugin-bump)
    ```
    // runs automatically
    yarn run version
@@ -143,7 +143,7 @@ $ yarn run test
    ```
    yarn version
    ```
-1. This automatically runs the function of the same name in `gulp-wpdtrt-plugin-bump`
+1. This automatically runs the script of the same name, to trigger [DTRT WordPress Plugin Bump](https://github.com/dotherightthing/gulp-wpdtrt-plugin-bump)
    ```
    // runs automatically
    yarn run version
