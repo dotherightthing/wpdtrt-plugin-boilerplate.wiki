@@ -111,8 +111,13 @@ $ yarn run test
 
 1. Test changes, on local dev
 2. Commit tested changes
-3. Update version strings:
+3. Update canonical version in `package.json`
 ```
+yarn version
+```
+4. This automatically runs the function of the same name in `gulp-wpdtrt-plugin-bump`
+```
+// runs automatically
 yarn run version
 ```
 4. Update `readme.txt`:
