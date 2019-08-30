@@ -112,19 +112,19 @@ $ yarn run test
 1. Test changes, on local dev
 1. Commit tested changes
 1. Update canonical boilerplate version in `package.json`
-```
-yarn version
-```
+   ```
+   yarn version
+   ```
 1. This automatically runs the function of the same name in `gulp-wpdtrt-plugin-bump`
-```
-// runs automatically
-yarn run version
-```
+   ```
+   // runs automatically
+   yarn run version
+   ```
 1. Update `readme.txt`:
-```
-* Fixed issue foo with bar (#123)
-* Added unicorns (#456)
-```
+   ```
+   * Fixed issue foo with bar (#123)
+   * Added unicorns (#456)
+   ```
 1. Commit with similar message
 1. Push.
 1. If tests pass, and log is clear, tag and push again.
@@ -136,24 +136,24 @@ yarn run version
 1. Commit tested changes
 1. Update the boilerplate version in `package.json`
 1. Download the latest packages and update the autoload file:
-```
-composer update
-```
+   ```
+   composer update
+   ```
 1. Update canonical plugin version in `package.json`
-```
-yarn version
-```
+   ```
+   yarn version
+   ```
 1. This automatically runs the function of the same name in `gulp-wpdtrt-plugin-bump`
-```
-// runs automatically
-yarn run version
-```
+   ```
+   // runs automatically
+   yarn run version
+   ```
 1. Update `readme.txt`:
-```
-* Update wpdtrt-plugin-boilerplate from n.n.n to n.n.n
-* Sync with generator-wpdtrt-plugin-boilerplate (n.n.n to n.n.n)
-* Other plugin-specific changes..
-```
+   ```
+   * Update wpdtrt-plugin-boilerplate from n.n.n to n.n.n
+   * Sync with generator-wpdtrt-plugin-boilerplate (n.n.n to n.n.n)
+   * Other plugin-specific changes..
+   ```
 1. Commit with similar message
 1. Push.
 1. If tests pass, and log is clear, tag and push again.
