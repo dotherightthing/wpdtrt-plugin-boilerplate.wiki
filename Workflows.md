@@ -113,6 +113,10 @@ $ yarn run test
 1. Commit tested changes
 1. Update canonical boilerplate version in `package.json`
    ```
+   // Disable automatic tag creation when yarn version is run
+   yarn config set version-git-tag false
+
+   // Do versioning
    yarn version
    ```
 1. This automatically runs the script of the same name, to trigger [DTRT WordPress Plugin Bump](https://github.com/dotherightthing/gulp-wpdtrt-plugin-bump)
@@ -141,7 +145,10 @@ $ yarn run test
    ```
 1. Update canonical plugin version in `package.json`
    ```
-   yarn version
+   // Disable automatic tag creation when yarn version is run
+   yarn config set version-git-tag false
+
+   // Do versioning
    ```
 1. This automatically runs the script of the same name, to trigger [DTRT WordPress Plugin Bump](https://github.com/dotherightthing/gulp-wpdtrt-plugin-bump)
    ```
