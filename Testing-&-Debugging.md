@@ -43,7 +43,7 @@ Useful links:
 * https://codesymphony.co/writing-wordpress-plugin-unit-tests/#object-factories
 * https://miya0001.github.io/wp-unit-docs/
 * https://codesymphony.co/creating-your-own-wordpress-unit-test-factories/
-* https://stackoverflow.com/a/27151309 - Stubs vs Mocks
+* [What's the difference between a mock & stub?](https://stackoverflow.com/a/27151309)
 
 ##### Automated WordPress testing (local)
 
