@@ -33,7 +33,7 @@ Unit tests may be authored in `./tests/test-pluginname.php`.
 
 Useful links:
 
-* [DTRT - PHP Unit Testing, revisited](https://gist.github.com/dotherightthing/c8dede3241909e931e62deaf3acf7b8b - Links)
+* [DTRT - PHP Unit Testing, revisited](https://gist.github.com/dotherightthing/c8dede3241909e931e62deaf3acf7b8b)
 * https://phpunit.readthedocs.io/en/7.1/configuration.html
 * http://richardsweeney.com/testing-integrations/
 * [Collection of notes on WP_UnitTestCase](https://gist.github.com/benlk/d1ac0240ec7c44abd393)
