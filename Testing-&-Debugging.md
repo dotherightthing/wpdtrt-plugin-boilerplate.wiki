@@ -33,13 +33,17 @@ Unit tests may be authored in `./tests/test-pluginname.php`.
 
 Useful links:
 
-* http://kb.dotherightthing.dan/php/wordpress/php-unit-testing-revisited/ - Links
+* [DTRT - PHP Unit Testing, revisited](https://gist.github.com/dotherightthing/c8dede3241909e931e62deaf3acf7b8b - Links)
+* https://phpunit.readthedocs.io/en/7.1/configuration.html
 * http://richardsweeney.com/testing-integrations/
-* https://gist.github.com/benlk/d1ac0240ec7c44abd393 - Collection of notes on WP_UnitTestCase
+* [Collection of notes on WP_UnitTestCase](https://gist.github.com/benlk/d1ac0240ec7c44abd393)
 * https://core.trac.wordpress.org/browser/trunk/tests/phpunit/includes/factory.php
 * https://core.trac.wordpress.org/browser/trunk/tests/phpunit/includes/factory/
-* https://stackoverflow.com/questions/35442512/how-to-use-wp-unittestcase-go-to-to-simulate-current-pageclass-wp-unittest-factory-for-term.php
+* [How to Use WP_UnitTestCase go_to() to Simulate Current Page](https://stackoverflow.com/questions/35442512/how-to-use-wp-unittestcase-go-to-to-simulate-current-pageclass-wp-unittest-factory-for-term.php)
 * https://codesymphony.co/writing-wordpress-plugin-unit-tests/#object-factories
+* https://miya0001.github.io/wp-unit-docs/
+* https://codesymphony.co/creating-your-own-wordpress-unit-test-factories/
+* https://stackoverflow.com/a/27151309 - Stubs vs Mocks
 
 ##### Automated WordPress testing (local)
 
