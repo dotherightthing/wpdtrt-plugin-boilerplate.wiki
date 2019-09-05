@@ -5,6 +5,7 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 ### Status
 
 * Stable @ 1.6.1
+* TODO: explain the functionality of the Gulp tasks
 
 ### On this page
 
