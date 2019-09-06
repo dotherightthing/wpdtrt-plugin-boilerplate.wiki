@@ -22,7 +22,7 @@ Example from `./composer.json`:
         "dotherightthing/wpdtrt-contentsections": "^0.1.7",
         "wpackagist-plugin/ambrosite-nextprevious-post-link-plus": "2.4.*"
     },
-    "extras": {
+    "extra": {
         "require-wp": [
             {
                 "name": "DTRT Content Sections",
