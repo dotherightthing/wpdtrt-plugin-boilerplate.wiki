@@ -4,7 +4,7 @@ DTRT WordPress Plugin Boilerplate supports user-configurable shortcodes and widg
 
 ### Status
 
-* Stable @ 1.3.2
+* Stable @ 1.6.9
 * Needs further documentation and testing re passing values to template, and overriding templates
 
 ***
@@ -17,20 +17,27 @@ The option array describes an input field which will be used to set a value with
 
 Input field types are self-documented in [./views/form-element-*.php](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/tree/master/views).
 
+The `default` value is used if the option is not included in the shortcode, e.g.:
+
+```php
+// with option.
+[wpdtrt_map_shortcode enlargement_link_text="View bigger map"]
+
+// without option.
+[wpdtrt_map_shortcode]
+```
+
 Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/blob/master/wpdtrt-map.php)
 
 ```
     $instance_options = array(
-      'unique_id' => array(
-        'type' => 'number',
-        'size' => 3,
-        'label' => __('Unique ID', 'wpdtrt-map'),
-      ),
+      ...
       'enlargement_link_text' => array(
-        'type' => 'text',
-        'size' => 30,
-        'label' => __('Enlargement link text', 'wpdtrt-map'),
-        'tip' => __('e.g. View larger map', 'wpdtrt-map')
+        'type'    => 'text',
+        'size'    => 30,
+        'label'   => __('Enlargement link text', 'wpdtrt-map'),
+        'tip'     => __('e.g. View larger map', 'wpdtrt-map'),
+        'default' => __('View on Google Maps', 'wpdtrt-map'),
       )
     );
 ```
