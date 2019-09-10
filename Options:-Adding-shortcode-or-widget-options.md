@@ -57,8 +57,9 @@ Example from [./wpdtrt-map.php](https://github.com/dotherightthing/wpdtrt-map/bl
       array(
         ...
         'selected_instance_options' => array(
-          'unique_id',
-          'enlargement_link_text'
+          ...
+          'enlargement_link_text',
+          ...
         )
       )
     );
