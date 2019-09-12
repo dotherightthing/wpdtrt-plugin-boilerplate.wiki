@@ -151,12 +151,7 @@ Note: Live website URLs are preferable (see [#92](https://github.com/dotherightt
 
 * Get a new API key: <https://tenon.io/register.php>
 * Get an existing API key: <https://tenon.io/apikey.php>
-* Edit cypress.json
-  ```
-  "env": {
-    "TENON_API_KEY": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
-  },
-  ```
+* Add the key to your local environment: <https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables>
 
 ##### Usage
 
