@@ -5,7 +5,6 @@ DTRT WordPress Plugin Boilerplate supports common & best practice approaches to 
 ### Status
 
 * Stable @ 1.5.0
-* Needs further documentation and testing re Tenon Accessibility testing via WordPress
 
 ***
 
@@ -132,39 +131,7 @@ Debug messages are output to `your_wordpress_folder/wp-content/debug.log`
 
 #### D) Cypress.io Front End Unit tests
 
-Note: Requires DTRT WordPress Plugin Boilerplate 1.5.7+
-
-##### Configuration
-
-Configuration is handled by the [DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate), but you may also edit this as follows:
-
-###### Base URL
-
-* Edit cypress.json
-  ```
-  "baseUrl": "https://dontbelievethehype.co.nz",
-  ```
-
-Note: Live website URLs are preferable (see [#92](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/issues/92)).
-
-###### Tenon
-
-* Get a new API key: <https://tenon.io/register.php>
-* Get an existing API key: <https://tenon.io/apikey.php>
-* Add the key to your local environment: <https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables>
-
-##### Usage
-
-```
-yarn cypress:open
-```
-
-##### Code samples
-
-* https://github.com/dotherightthing/automated-testing-cypress
-* https://docs.cypress.io/
-
-***
+See: [Testing & Debugging: Cypress.io](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/wiki/Testing-&-Debugging:-Cypress.io)
 
 ### Documentation
 
