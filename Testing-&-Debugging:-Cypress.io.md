@@ -64,8 +64,8 @@ etc.
 cy.get( '@galleryViewerBelowFold' )
     .should( 'have.class', 'wpdtrt-gallery' )
     .should( 'have.class', 'gallery-viewer' )
-    .should( 'have.data', 'has-gallery', 'false' )
-    .should( 'have.data', 'expanded', 'false' );
+    .should( 'have.attr', 'data-has-gallery', 'false' )
+    .should( 'have.attr', 'data-expanded', 'false' );
 ```
 
 ### Code samples
