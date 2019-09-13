@@ -46,12 +46,14 @@ See [Set up environmental variables - Tenon API key](https://github.com/dotherig
 
 > Cypress bundles the popular Chai assertion library, as well as helpful extensions for Sinon and jQuery, bringing you dozens of powerful assertions for free.
 
-[`chai-jquery`](https://github.com/chaijs/chai-jquery)'s [assertions](https://docs.cypress.io/guides/references/assertions.html) are used with with chai's `expect` or [`should`](https://docs.cypress.io/api/commands/should.html) assertions:
+[Chai-jQuery](https://docs.cypress.io/guides/references/assertions.html#Chai-jQuery)'s assertions are used with with chai's `expect` or [`should`](https://docs.cypress.io/api/commands/should.html) assertions:
 
 * `have.attr`
 * `have.class`
 * `have.css`
 * `have.data`
+
+etc.
 
 ```
 // default viewer attributes
