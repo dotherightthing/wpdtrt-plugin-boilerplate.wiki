@@ -33,7 +33,6 @@ Edit `cypress.json`:
 
 ```
 "baseUrl": "http://dontbelievethehype2.dan"
-
 ```
 
 ### Tenon
