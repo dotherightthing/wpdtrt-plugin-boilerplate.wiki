@@ -7,12 +7,40 @@ Cypress is used to automate end to end testing.
 
 ### Status
 
+* Requires DTRT WordPress Plugin Boilerplate 1.5.7+
 * Stable @ 1.6.8
 * Needs further documentation and testing re Tenon Accessibility testing via WordPress
 
 ***
 
 ## Usage
+
+```
+yarn run test
+```
+
+```
+./node_modules/.bin/cypress open   
+```
+
+## Configuration
+
+### Base URL
+
+Configuration is handled by the [DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate), but you may also edit this as follows:
+
+Edit `cypress.json`:
+
+```
+"baseUrl": "http://dontbelievethehype2.dan"
+
+```
+
+### Tenon
+
+See [Set up environmental variables - Tenon API key](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/wiki/Set-up-environmental-variables).
+
+## Writing tests
 
 ### DOM Assertions
 
@@ -33,3 +61,7 @@ cy.get( '@galleryViewerBelowFold' )
     .should( 'have.data', 'expanded', 'false' );
 ```
 
+## Code samples
+
+* https://github.com/dotherightthing/automated-testing-cypress
+* https://docs.cypress.io/
