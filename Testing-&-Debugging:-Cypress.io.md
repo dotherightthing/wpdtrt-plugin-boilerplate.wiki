@@ -61,7 +61,7 @@ cy.get( '@galleryViewerBelowFold' )
     .should( 'have.data', 'expanded', 'false' );
 ```
 
-## Code samples
+### Code samples
 
 * https://github.com/dotherightthing/automated-testing-cypress
 * https://docs.cypress.io/
