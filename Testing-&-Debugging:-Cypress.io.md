@@ -5,6 +5,10 @@ Cypress is used to automate end to end testing.
 > End-to-end testing is a methodology used to test whether the flow of an application is performing as designed from start to finish. The purpose of carrying out end-to-end tests is to identify system dependencies and to ensure that the right information is passed between various system components and systems.
 > ~ https://www.techopedia.com/definition/7035/end-to-end-test
 
+### Applies to
+
+* Generated plugins
+
 ### Status
 
 * Requires DTRT WordPress Plugin Boilerplate 1.5.7+
