@@ -48,6 +48,16 @@ Useful links:
 
 WP_UnitTestCase tests create a dedicated WordPress environment at runtime.
 
+##### MAMP Settings
+
+Window > Main Window > MySQL > Allow network access to MySQL: only from this Mac
+
+You may test/debug this with:
+
+```
+mysqladmin create database_name --user=theuser '--password=thepassword' --host=localhost --protocol=tcp
+```
+
 ###### Environmental variables (1.4.25)
 
 Add your local MySQL credentials to your bash profile, to avoid storing multiple copies of sensitive information.
