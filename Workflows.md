@@ -5,7 +5,7 @@ The DTRT WordPress Plugin Boilerplate system uses Yeoman, Gulp and Travis build 
 ### Status
 
 * Stable @ 1.6.1
-* TODO: explain the functionality of the NPM scripts (see #177)
+* TODO: explain the functionality of the NPM scripts (see [#177](https://github.com/dotherightthing/wpdtrt-plugin-boilerplate/issues/177))
 
 ### On this page
 
