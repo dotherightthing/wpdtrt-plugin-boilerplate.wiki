@@ -145,7 +145,7 @@ $ yarn run test
 
 1. Test changes, on local dev
 1. Commit tested changes
-1. Update the boilerplate version in `package.json`
+1. Update the boilerplate version in `composer.json`
 1. Download the latest packages and update the autoload file:
    ```
    composer update
