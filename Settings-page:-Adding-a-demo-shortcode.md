@@ -17,6 +17,8 @@ One demo shortcode may be displayed on the plugin settings page. This gives plug
 
 `demo_shortcode_params` are set in the root plugin page, `wpdtrt-plugin-boilerplatename.php`.
 
+Note: if specifying a `demo_shortcode_params` array, the `number` is required.
+
 Example from [wpdtrt-map](https://github.com/dotherightthing/wpdtrt-map/blob/wpplugin/wpdtrt-map.php):
 
 ```
